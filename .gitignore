@@ -1,0 +1,7 @@
+# Never commit ephemeral 7-day market DB, caches, or logs to Git history
+state/market_intel.db*
+state/ephemeral_cache/
+state/ephemeral_logs/
+__pycache__/
+*.pyc
+.env

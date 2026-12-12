@@ -1,0 +1,78 @@
+{
+  "version": "1.1",
+  "run_mode": "standalone",
+  "timezone": "Asia/Manila",
+  "brief_time": "07:00",
+  "data_dir": "./state",
+  "markets": {
+    "equities_enabled": true,
+    "crypto_enabled": true,
+    "crypto_top_n": 30
+  },
+  "watchlist": [],
+  "target_accounts": [
+    {
+      "platform": "bluesky",
+      "handle": "bloomberg.com",
+      "label": "Bloomberg (Bluesky)"
+    },
+    {
+      "platform": "github",
+      "handle": "bitcoin/bitcoin",
+      "ticker": "BTC",
+      "asset_class": "crypto",
+      "label": "Bitcoin Core Releases"
+    },
+    {
+      "platform": "github",
+      "handle": "ethereum/go-ethereum",
+      "ticker": "ETH",
+      "asset_class": "crypto",
+      "label": "Go-Ethereum Releases"
+    }
+  ],
+  "screening": {
+    "candidate_cap": 30,
+    "max_targets_published": 10,
+    "min_targets_for_brief": 3,
+    "risk_alert_threshold": 70,
+    "liquidity_preset": "moderate"
+  },
+  "ai": {
+    "provider": "auto",
+    "model": "gemini-2.5-flash",
+    "daily_cost_cap_usd": 5.0,
+    "max_single_run_pct_of_daily": 0.3
+  },
+  "sources": {
+    "sec_user_agent": "TRACE24-GitHubStudio/1.1 (replace-with-your-email@example.com)",
+    "equities": {
+      "stooq_enabled": false,
+      "finnhub_enabled": true,
+      "polygon_enabled": false
+    },
+    "crypto": {
+      "coingecko_enabled": true,
+      "coinbase_enabled": true,
+      "hyperliquid_enabled": true
+    },
+    "news": {
+      "sec_edgar_enabled": true,
+      "federal_reserve_enabled": false,
+      "coindesk_rss_enabled": true,
+      "cnbc_rss_enabled": true
+    },
+    "target_accounts": {
+      "bluesky_enabled": true,
+      "github_releases_enabled": true
+    }
+  },
+  "feeds": {
+    "public_url": "https://bzenny.github.io/trace24-studio",
+    "title": "TRACE24 Analyst Studio",
+    "strip_non_redistributable_raw_values": true
+  },
+  "retention": {
+    "market_data_days": 7
+  }
+}

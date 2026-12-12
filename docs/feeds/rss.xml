@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>TRACE24 Analyst Studio</title>
+    <link>https://bzenny.github.io/trace24-studio</link>
+    <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 12 Dec 2026 14:48:02 +0000</lastBuildDate>
+    <item>
+      <title>Daily Brief (20261212): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20261212:nosignal</guid>
+      <link>https://bzenny.github.io/trace24-studio/#targets</link>
+      <pubDate>Sat, 12 Dec 2026 14:30:01 +0000</pubDate>
+      <description>No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 24 blocked by gate/risk/freshness/liquidity filters).
+
+Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
+    </item>
+  </channel>
+</rss>

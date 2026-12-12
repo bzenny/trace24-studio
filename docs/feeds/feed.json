@@ -1,0 +1,20 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "TRACE24 Analyst Studio",
+  "home_page_url": "https://bzenny.github.io/trace24-studio",
+  "feed_url": "https://bzenny.github.io/trace24-studio/feeds/feed.json",
+  "description": "TRACE24 Daily Brief & Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+  "items": [
+    {
+      "id": "trace24:brief-20261212:nosignal",
+      "url": "https://bzenny.github.io/trace24-studio/#targets",
+      "title": "Daily Brief (20261212): No strong signals today",
+      "content_text": "No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 24 blocked by gate/risk/freshness/liquidity filters).\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+      "date_published": "2026-12-12T14:30:01Z",
+      "tags": [
+        "daily-brief",
+        "no-signal"
+      ]
+    }
+  ]
+}

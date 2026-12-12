@@ -1,0 +1,55 @@
+name: TRACE24 Daily Analyst Brief
+
+on:
+  schedule:
+    # 23:00 UTC = 07:00 Asia/Manila (daily)
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      liquidity_preset:
+        description: "Liquidity Floor Preset"
+        type: choice
+        default: "moderate"
+        options:
+          - aggressive
+          - moderate
+          - conservative
+          - no_loss_level_gain
+      daily_ai_cap_usd:
+        description: "Daily AI Cost Cap (USD)"
+        type: string
+        default: "5.00"
+
+permissions:
+  contents: write
+
+jobs:
+  build-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12 (zero third-party pip packages required)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run TRACE24 pipeline and build static Analyst Studio
+        env:
+          TRACE24_LIQUIDITY_PRESET: ${{ inputs.liquidity_preset || 'moderate' }}
+          TRACE24_DAILY_AI_CAP_USD: ${{ inputs.daily_ai_cap_usd || '5.00' }}
+          TRACE24_PUBLIC_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          # Optional free-tier secrets (set in Repo Settings -> Secrets -> Actions)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          COINGECKO_DEMO_API_KEY: ${{ secrets.COINGECKO_DEMO_API_KEY }}
+        run: python3 scripts/build_studio.py
+
+      - name: Publish updated Analyst Studio to GitHub Pages (docs/)
+        run: |
+          git config user.name "trace24-bot"
+          git config user.email "trace24-bot@users.noreply.github.com"
+          git add docs/ state/persistent.db
+          git diff --cached --quiet || git commit -m "chore(trace24): daily brief $(date -u +%Y-%m-%d)"
+          git push

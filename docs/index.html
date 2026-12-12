@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRACE24 — Free Analyst Studio</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-row">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1>TRACE24 Studio</h1>
+          <p class="subtitle">Free GitHub Actions + Pages Market Research Engine</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="preset-pill" class="pill pill-neutral">Preset: Moderate</span>
+        <a href="./feeds/rss.xml" target="_blank" rel="noopener" class="pill pill-link">RSS 2.0</a>
+        <a href="./feeds/feed.json" target="_blank" rel="noopener" class="pill pill-link">JSON Feed</a>
+      </div>
+    </div>
+
+    <section class="meter-strip" aria-label="AI Budget and Context Meter">
+      <div class="meter-item">
+        <div class="meter-head">
+          <span>Daily AI Cap</span>
+          <strong id="meter-daily-text">$0.00 / $5.00 (0%)</strong>
+        </div>
+        <div class="meter-track">
+          <div id="meter-daily-bar" class="meter-fill" style="width: 0%"></div>
+          <div class="meter-marker" style="left: 30%" title="30% single-run ceiling"></div>
+        </div>
+      </div>
+      <div class="meter-item">
+        <div class="meter-head">
+          <span>Single-Run Cap (Max 30%)</span>
+          <strong id="meter-run-text">$0.00 / $1.50 (0%)</strong>
+        </div>
+        <div class="meter-track">
+          <div id="meter-run-bar" class="meter-fill meter-fill-run" style="width: 0%"></div>
+        </div>
+      </div>
+      <div class="meter-item">
+        <div class="meter-head">
+          <span>Context Meter</span>
+          <strong id="meter-ctx-text">0 / 128k tok (0%)</strong>
+        </div>
+        <div class="meter-track">
+          <div id="meter-ctx-bar" class="meter-fill meter-fill-ctx" style="width: 0%"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="notice-banner" role="note">
+      Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.
+    </div>
+  </header>
+
+  <nav class="nav-tabs" aria-label="Studio sections">
+    <button class="tab-btn active" data-screen="targets">Today's Targets</button>
+    <button class="tab-btn" data-screen="ticker">Ticker</button>
+    <button class="tab-btn" data-screen="trace">7-Day Trace</button>
+    <button class="tab-btn" data-screen="sources">Sources &amp; Config</button>
+  </nav>
+
+  <main class="container">
+    <section id="screen-targets" class="screen active">
+      <div class="grid-2">
+        <article class="card">
+          <h2>Market Context (24h Window)</h2>
+          <div id="market-context-lines" class="muted-list">Loading...</div>
+        </article>
+        <article class="card">
+          <h2>Yesterday's Results <span class="tag-hypo">Hypothetical</span></h2>
+          <div id="yesterday-stats" class="kpi-row"></div>
+        </article>
+      </div>
+
+      <div class="section-header">
+        <h2>Today's Research Targets (Max 10)</h2>
+        <span id="brief-meta" class="muted"></span>
+      </div>
+      <div id="targets-container" class="stack"></div>
+
+      <div class="section-header">
+        <h2>Risk Alerts &amp; Invalidations</h2>
+      </div>
+      <div id="alerts-container" class="stack"></div>
+    </section>
+
+    <section id="screen-ticker" class="screen">
+      <div class="section-header">
+        <h2>Intelligence Ticker</h2>
+      </div>
+      <div class="filter-bar">
+        <button class="chip active" data-ticker-filter="all">All</button>
+        <button class="chip" data-ticker-filter="daily_brief">Daily Brief</button>
+        <button class="chip" data-ticker-filter="risk_alerts">Risk Alerts</button>
+      </div>
+      <div id="ticker-list" class="stack"></div>
+    </section>
+
+    <section id="screen-trace" class="screen">
+      <div class="section-header">
+        <h2>Seven-Day Rolling Trace</h2>
+      </div>
+      <article class="card">
+        <h3>Aggregate Evaluation <span class="tag-hypo">Hypothetical · Zero Look-Ahead</span></h3>
+        <div id="trace-agg-stats" class="kpi-row"></div>
+      </article>
+      <div id="trace-signals" class="stack"></div>
+    </section>
+
+    <section id="screen-sources" class="screen">
+      <div class="section-header">
+        <h2>Source Health &amp; Studio Configuration</h2>
+      </div>
+      <article class="card">
+        <h3>Active Configuration (Edit <code>config.json</code> or trigger via GitHub Actions)</h3>
+        <div id="config-summary" class="kv-grid"></div>
+      </article>
+      <div id="source-register-list" class="stack"></div>
+    </section>
+  </main>
+
+  <nav class="mobile-nav" style="grid-template-columns: repeat(4, 1fr);" aria-label="Mobile navigation">
+    <button class="m-tab active" data-screen="targets">Targets</button>
+    <button class="m-tab" data-screen="ticker">Ticker</button>
+    <button class="m-tab" data-screen="trace">7d Trace</button>
+    <button class="m-tab" data-screen="sources">Sources</button>
+  </nav>
+
+  <script src="./app.js"></script>
+</body>
+</html>
