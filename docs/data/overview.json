@@ -3,16 +3,16 @@
   "run_status": "completed",
   "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "brief": {
-    "brief_id": "brief-20261214",
-    "date_key": "20261214",
-    "generated_at": "2026-12-14T10:23:07Z",
+    "brief_id": "brief-20261216",
+    "date_key": "20261216",
+    "generated_at": "2026-12-15T16:21:58Z",
     "timezone": "Asia/Manila",
     "liquidity_preset": "Moderate",
     "ai_provider": "deterministic_fallback",
     "ai_is_llm": false,
     "market_context": [
       "Equities: no equity snapshots available in this window.",
-      "Crypto 24/7 (25 tracked): BTC -2.31%; top-universe avg -0.94% as of 2026-12-14T10:23:07Z."
+      "Crypto 24/7 (25 tracked): BTC -4.42%; top-universe avg -3.26% as of 2026-12-15T16:21:58Z."
     ],
     "yesterday_results": {
       "stat_key": "overall",
@@ -21,11 +21,12 @@
       "expired_signals": 0,
       "invalidated_signals": 0,
       "direction_hits": 0,
-      "direction_accuracy_pct": null,
-      "invalidation_rate_pct": null,
       "avg_relative_return_pct": 0.0,
       "avg_mfe_pct": 0.0,
       "avg_mae_pct": 0.0,
+      "updated_at": "2026-12-14T10:23:11Z",
+      "direction_accuracy_pct": null,
+      "invalidation_rate_pct": null,
       "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
     },
     "targets": [],
@@ -35,9 +36,19 @@
     "gated_out_count": 23,
     "gated_out_sample": [
       {
-        "id": "t24-20261214-BTC",
+        "id": "t24-20261216-ZEC",
+        "ticker": "ZEC",
+        "opportunity_score": 42.8,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261216-BTC",
         "ticker": "BTC",
-        "opportunity_score": 42.6,
+        "opportunity_score": 48.0,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -45,19 +56,19 @@
         ]
       },
       {
-        "id": "t24-20261214-ETH",
-        "ticker": "ETH",
-        "opportunity_score": 42.4,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261214-BTW",
+        "id": "t24-20261216-BTW",
         "ticker": "BTW",
-        "opportunity_score": 41.9,
+        "opportunity_score": 42.3,
+        "risk_score": 36.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261216-NEAR",
+        "ticker": "NEAR",
+        "opportunity_score": 36.6,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -65,9 +76,9 @@
         ]
       },
       {
-        "id": "t24-20261214-LTC",
-        "ticker": "LTC",
-        "opportunity_score": 33.7,
+        "id": "t24-20261216-DOGE",
+        "ticker": "DOGE",
+        "opportunity_score": 38.2,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -75,9 +86,9 @@
         ]
       },
       {
-        "id": "t24-20261214-CC",
-        "ticker": "CC",
-        "opportunity_score": 30.4,
+        "id": "t24-20261216-SOL",
+        "ticker": "SOL",
+        "opportunity_score": 34.2,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -85,7 +96,27 @@
         ]
       },
       {
-        "id": "t24-20261214-RLUSD",
+        "id": "t24-20261216-ETH",
+        "ticker": "ETH",
+        "opportunity_score": 34.8,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261216-WBT",
+        "ticker": "WBT",
+        "opportunity_score": 35.0,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261216-RLUSD",
         "ticker": "RLUSD",
         "opportunity_score": 31.9,
         "risk_score": 18.0,
@@ -95,39 +126,9 @@
         ]
       },
       {
-        "id": "t24-20261214-AVAX",
-        "ticker": "AVAX",
-        "opportunity_score": 33.5,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261214-DOGE",
-        "ticker": "DOGE",
-        "opportunity_score": 29.4,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261214-NEAR",
-        "ticker": "NEAR",
-        "opportunity_score": 32.1,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261214-USDG",
-        "ticker": "USDG",
-        "opportunity_score": 31.9,
+        "id": "t24-20261216-LINK",
+        "ticker": "LINK",
+        "opportunity_score": 34.1,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -138,7 +139,7 @@
     "validation_rejections": [],
     "stopped_mid_run_reason": null,
     "budget_meter": {
-      "date_key": "20261214",
+      "date_key": "20261216",
       "daily_cap_usd": 5.0,
       "daily_spent_usd": 0.0,
       "daily_remaining_usd": 5.0,
@@ -157,7 +158,7 @@
       "status": "ok",
       "inform_before_moving": false,
       "message": "Within budget: projected run $0.0000 (0.0% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-      "updated_at": "2026-12-14T10:23:11Z"
+      "updated_at": "2026-12-15T16:22:08Z"
     },
     "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently."
   },
@@ -174,7 +175,7 @@
     "preset": "moderate"
   },
   "budget_meter": {
-    "date_key": "20261214",
+    "date_key": "20261216",
     "daily_cap_usd": 5.0,
     "daily_spent_usd": 0.0,
     "daily_remaining_usd": 5.0,
@@ -193,7 +194,7 @@
     "status": "ok",
     "inform_before_moving": false,
     "message": "Within budget: projected run $0.0729 (1.5% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-    "updated_at": "2026-12-14T10:23:11Z"
+    "updated_at": "2026-12-15T16:22:08Z"
   },
   "aggregate_eval": {
     "stat_key": "overall",
@@ -205,7 +206,7 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-14T10:23:11Z",
+    "updated_at": "2026-12-15T16:22:08Z",
     "direction_accuracy_pct": null,
     "invalidation_rate_pct": null,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
