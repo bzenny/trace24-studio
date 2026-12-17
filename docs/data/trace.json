@@ -1,18 +1,130 @@
 {
   "windows": {
-    "reference_time": "2026-12-16T10:02:44Z",
-    "primary_start": "2026-12-15T10:02:44Z",
-    "primary_end": "2026-12-16T10:02:44Z",
-    "context_start": "2026-12-09T10:02:44Z",
-    "context_end": "2026-12-16T10:02:44Z",
-    "retention_cutoff": "2026-12-09T10:02:44Z"
+    "reference_time": "2026-12-17T02:56:35Z",
+    "primary_start": "2026-12-16T02:56:35Z",
+    "primary_end": "2026-12-17T02:56:35Z",
+    "context_start": "2026-12-10T02:56:35Z",
+    "context_end": "2026-12-17T02:56:35Z",
+    "retention_cutoff": "2026-12-10T02:56:35Z"
   },
   "retention_days": 7,
-  "signals": [],
+  "signals": [
+    {
+      "id": "t24-20261217-BTC",
+      "asset": {
+        "name": "Bitcoin",
+        "ticker": "BTC",
+        "class": "crypto",
+        "venue": "CoinGecko Aggregated Spot"
+      },
+      "published_at": "2026-12-17T02:56:29Z",
+      "window": {
+        "start": "2026-12-16T02:56:29Z",
+        "end": "2026-12-17T02:56:29Z"
+      },
+      "data_as_of": "2026-12-17T02:54:55Z",
+      "reference_price": {
+        "value": null,
+        "currency": "USD",
+        "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
+      },
+      "session_status": "continuous",
+      "classification": "Catalyst-driven",
+      "direction": "bullish",
+      "opportunity_score": 57.0,
+      "risk_score": 18.0,
+      "confidence": "medium",
+      "catalyst": {
+        "summary": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+        "verified": true
+      },
+      "supporting": [
+        "Modest 24h/1d price change (-0.36%); range-bound action.",
+        "Catalyst (verified by 2+ independent sources): Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 [cnbc_rss].",
+        "5 related events logged in rolling 24h window."
+      ],
+      "contradicting": [],
+      "summary": "Bitcoin (BTC) moved -0.36% over the 24h window with a catalyst-driven setup (bullish bias; opp 57/100, risk 18/100). Primary driver: Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000. Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
+      "invalidation": [
+        "Range resolution against catalyst direction on rising volume invalidates thesis.",
+        "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
+      ],
+      "upcoming_events": [],
+      "sources": [
+        {
+          "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "retrieved_at": "2026-12-17T02:56:29Z",
+          "source_id": "coingecko_crypto",
+          "tier": "secondary"
+        },
+        {
+          "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+          "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+          "retrieved_at": "2026-12-17T02:56:29Z",
+          "source_id": "cnbc_rss",
+          "tier": "secondary"
+        },
+        {
+          "title": "For the first time in three years, bitcoin is falling harder than other coins",
+          "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+          "retrieved_at": "2026-12-17T02:56:29Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
+        },
+        {
+          "title": "Bitcoin's obituaries are back, and that's a good thing",
+          "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+          "retrieved_at": "2026-12-17T02:56:29Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
+        },
+        {
+          "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
+          "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+          "retrieved_at": "2026-12-17T02:56:29Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
+        },
+        {
+          "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+          "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+          "retrieved_at": "2026-12-17T02:56:29Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
+        }
+      ],
+      "expires_at": "2026-12-24T02:56:29Z",
+      "revisions": [],
+      "evaluation": "pending",
+      "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+      "freshness": {
+        "status": "fresh",
+        "is_stale": false,
+        "age_minutes": 1.6,
+        "limit_minutes": 90,
+        "note": "Data age 1.6m vs freshness limit 90m."
+      },
+      "score_breakdown": {
+        "technical_strength": 36.0,
+        "catalyst_significance": 88.0,
+        "volume_and_liquidity": 80.6,
+        "target_account_activity": 20.0,
+        "persistence_7d": 31.0,
+        "evidence_quality": 78.0
+      },
+      "analyst_providers": {
+        "technical": "deterministic_fallback",
+        "catalyst": "deterministic_fallback",
+        "risk": "deterministic_fallback"
+      },
+      "_feed_bucket": "daily_brief"
+    }
+  ],
   "evaluations": [],
   "aggregate": {
     "stat_key": "overall",
-    "total_signals": 0,
+    "total_signals": 1,
     "scored_signals": 0,
     "expired_signals": 0,
     "invalidated_signals": 0,
@@ -20,9 +132,9 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-16T10:02:44Z",
+    "updated_at": "2026-12-17T02:56:35Z",
     "direction_accuracy_pct": null,
-    "invalidation_rate_pct": null,
+    "invalidation_rate_pct": 0.0,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
   },
   "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently."
