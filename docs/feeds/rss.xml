@@ -5,38 +5,15 @@
     <link>https://bzenny.github.io/trace24-studio</link>
     <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:56:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:53:19 +0000</lastBuildDate>
     <item>
-      <title>Daily Brief (20261217): No strong signals today</title>
-      <guid isPermaLink="false">trace24:brief-20261217:nosignal</guid>
+      <title>Daily Brief (20261218): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20261218:nosignal</guid>
       <link>https://bzenny.github.io/trace24-studio/#targets</link>
-      <pubDate>Thu, 17 Dec 2026 02:56:29 +0000</pubDate>
-      <description>No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
+      <pubDate>Fri, 18 Dec 2026 01:53:14 +0000</pubDate>
+      <description>No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
 
 Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
-    </item>
-    <item>
-      <title>[1] BTC · bullish · medium · 57/18 · Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000</title>
-      <guid isPermaLink="false">t24-20261217-BTC</guid>
-      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261217-BTC</link>
-      <category>Daily Brief</category>
-      <pubDate>Thu, 17 Dec 2026 02:56:29 +0000</pubDate>
-      <description>Bitcoin (BTC) moved -0.36% over the 24h window with a catalyst-driven setup (bullish bias; opp 57/100, risk 18/100). Primary driver: Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000. Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
-
-Classification: Catalyst-driven | Direction: bullish | Opportunity: 57.0/100 | Risk: 18.0/100 | Confidence: medium
-Invalidation:
-- Range resolution against catalyst direction on rising volume invalidates thesis.
-- Official retraction, adverse regulatory filing, or contradicting primary-source disclosure.
-
-Sources:
-- CoinGecko 24h Market Data for Bitcoin (BTC) (https://www.coingecko.com/en/coins/bitcoin)
-- Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 (https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html)
-- For the first time in three years, bitcoin is falling harder than other coins (https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins)
-- Bitcoin's obituaries are back, and that's a good thing (https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing)
-- Live updates: Bitcoin recovers from worst levels as stocks post big gains (https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge)
-- Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks (https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks)
-
-Notice: Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>
   </channel>
 </rss>
