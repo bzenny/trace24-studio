@@ -1,11 +1,11 @@
 {
   "windows": {
-    "reference_time": "2026-12-18T01:53:19Z",
-    "primary_start": "2026-12-17T01:53:19Z",
-    "primary_end": "2026-12-18T01:53:19Z",
-    "context_start": "2026-12-11T01:53:19Z",
-    "context_end": "2026-12-18T01:53:19Z",
-    "retention_cutoff": "2026-12-11T01:53:19Z"
+    "reference_time": "2026-12-19T01:50:03Z",
+    "primary_start": "2026-12-18T01:50:03Z",
+    "primary_end": "2026-12-19T01:50:03Z",
+    "context_start": "2026-12-12T01:50:03Z",
+    "context_end": "2026-12-19T01:50:03Z",
+    "retention_cutoff": "2026-12-12T01:50:03Z"
   },
   "retention_days": 7,
   "signals": [],
@@ -20,7 +20,7 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-18T01:53:19Z",
+    "updated_at": "2026-12-19T01:50:03Z",
     "direction_accuracy_pct": null,
     "invalidation_rate_pct": null,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
