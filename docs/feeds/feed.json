@@ -6,15 +6,127 @@
   "description": "TRACE24 Daily Brief & Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "items": [
     {
-      "id": "trace24:brief-20261220:nosignal",
+      "id": "trace24:brief-20261221:nosignal",
       "url": "https://bzenny.github.io/trace24-studio/#targets",
-      "title": "Daily Brief (20261220): No strong signals today",
-      "content_text": "No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "date_published": "2026-12-20T01:36:08Z",
+      "title": "Daily Brief (20261221): No strong signals today",
+      "content_text": "No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 21 blocked by gate/risk/freshness/liquidity filters).\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+      "date_published": "2026-12-21T01:45:18Z",
       "tags": [
         "daily-brief",
         "no-signal"
       ]
+    },
+    {
+      "id": "t24-20261221-BTC",
+      "url": "https://bzenny.github.io/trace24-studio/#signal/t24-20261221-BTC",
+      "title": "[1] BTC · neutral-volatile · high · 68/18 · v31.4: Bitcoin Core 31.4 final",
+      "content_text": "Bitcoin (BTC) moved -2.15% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 68/100, risk 18/100). Primary driver: v31.4: Bitcoin Core 31.4 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+      "date_published": "2026-12-21T01:45:18Z",
+      "tags": [
+        "daily-brief",
+        "crypto",
+        "neutral-volatile",
+        "catalyst-driven"
+      ],
+      "_trace24": {
+        "id": "t24-20261221-BTC",
+        "asset": {
+          "name": "Bitcoin",
+          "ticker": "BTC",
+          "class": "crypto",
+          "venue": "CoinGecko Aggregated Spot"
+        },
+        "published_at": "2026-12-21T01:45:18Z",
+        "window": {
+          "start": "2026-12-20T01:45:18Z",
+          "end": "2026-12-21T01:45:18Z"
+        },
+        "data_as_of": "2026-12-21T01:44:54Z",
+        "reference_price": {
+          "value": null,
+          "currency": "USD",
+          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (§5); view internally in dashboard."
+        },
+        "session_status": "continuous",
+        "classification": "Catalyst-driven",
+        "direction": "neutral-volatile",
+        "opportunity_score": 68.1,
+        "risk_score": 18.0,
+        "confidence": "high",
+        "catalyst": {
+          "summary": "v31.4: Bitcoin Core 31.4 final",
+          "verified": true
+        },
+        "supporting": [
+          "Modest 24h/1d price change (-2.15%); range-bound action.",
+          "Catalyst (verified primary-source event): v31.4: Bitcoin Core 31.4 final [github_releases].",
+          "3 related events logged in rolling 24h window."
+        ],
+        "contradicting": [
+          "Below-average relative volume (0.35x baseline) weakens conviction."
+        ],
+        "summary": "Bitcoin (BTC) moved -2.15% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 68/100, risk 18/100). Primary driver: v31.4: Bitcoin Core 31.4 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
+        "invalidation": [
+          "Range resolution against catalyst direction on rising volume invalidates thesis.",
+          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
+        ],
+        "upcoming_events": [],
+        "sources": [
+          {
+            "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
+            "url": "https://www.coingecko.com/en/coins/bitcoin",
+            "retrieved_at": "2026-12-21T01:45:18Z",
+            "source_id": "coingecko_crypto",
+            "tier": "secondary"
+          },
+          {
+            "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+            "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+            "retrieved_at": "2026-12-21T01:45:18Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
+          },
+          {
+            "title": "v31.4: Bitcoin Core 31.4 final",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
+            "retrieved_at": "2026-12-21T01:45:18Z",
+            "source_id": "github_releases",
+            "tier": "primary"
+          },
+          {
+            "title": "v32.2: Bitcoin Core 32.2 final",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
+            "retrieved_at": "2026-12-21T01:45:18Z",
+            "source_id": "github_releases",
+            "tier": "primary"
+          }
+        ],
+        "expires_at": "2026-12-28T01:45:18Z",
+        "revisions": [],
+        "evaluation": "pending",
+        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+        "freshness": {
+          "status": "fresh",
+          "is_stale": false,
+          "age_minutes": 0.4,
+          "limit_minutes": 90,
+          "note": "Data age 0.4m vs freshness limit 90m."
+        },
+        "score_breakdown": {
+          "technical_strength": 33.0,
+          "catalyst_significance": 96.0,
+          "volume_and_liquidity": 67.0,
+          "target_account_activity": 90.0,
+          "persistence_7d": 31.0,
+          "evidence_quality": 92.0
+        },
+        "analyst_providers": {
+          "technical": "deterministic_fallback",
+          "catalyst": "deterministic_fallback",
+          "risk": "deterministic_fallback"
+        },
+        "_feed_bucket": "daily_brief"
+      }
     }
   ]
 }
