@@ -5,34 +5,36 @@
     <link>https://bzenny.github.io/trace24-studio</link>
     <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:38:34 +0000</lastBuildDate>
     <item>
-      <title>Daily Brief (20261221): No strong signals today</title>
-      <guid isPermaLink="false">trace24:brief-20261221:nosignal</guid>
+      <title>Daily Brief (20261222): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20261222:nosignal</guid>
       <link>https://bzenny.github.io/trace24-studio/#targets</link>
-      <pubDate>Mon, 21 Dec 2026 01:45:18 +0000</pubDate>
-      <description>No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 21 blocked by gate/risk/freshness/liquidity filters).
+      <pubDate>Tue, 22 Dec 2026 03:38:28 +0000</pubDate>
+      <description>No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
 
 Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>
     <item>
-      <title>[1] BTC · neutral-volatile · high · 68/18 · v31.4: Bitcoin Core 31.4 final</title>
-      <guid isPermaLink="false">t24-20261221-BTC</guid>
-      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261221-BTC</link>
+      <title>[1] BTC · neutral-volatile · high · 61/18 · v30.6: Bitcoin Core 30.6 final</title>
+      <guid isPermaLink="false">t24-20261222-BTC</guid>
+      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261222-BTC</link>
       <category>Daily Brief</category>
-      <pubDate>Mon, 21 Dec 2026 01:45:18 +0000</pubDate>
-      <description>Bitcoin (BTC) moved -2.15% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 68/100, risk 18/100). Primary driver: v31.4: Bitcoin Core 31.4 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
+      <pubDate>Tue, 22 Dec 2026 03:38:28 +0000</pubDate>
+      <description>Bitcoin (BTC) moved -0.05% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 61/100, risk 18/100). Primary driver: v30.6: Bitcoin Core 30.6 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
 
-Classification: Catalyst-driven | Direction: neutral-volatile | Opportunity: 68.1/100 | Risk: 18.0/100 | Confidence: high
+Classification: Catalyst-driven | Direction: neutral-volatile | Opportunity: 60.6/100 | Risk: 18.0/100 | Confidence: high
 Invalidation:
 - Range resolution against catalyst direction on rising volume invalidates thesis.
 - Official retraction, adverse regulatory filing, or contradicting primary-source disclosure.
 
 Sources:
 - CoinGecko 24h Market Data for Bitcoin (BTC) (https://www.coingecko.com/en/coins/bitcoin)
-- Adam Back sparks speculation with comment about Satoshi moving bitcoin (https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations)
-- v31.4: Bitcoin Core 31.4 final (https://github.com/bitcoin/bitcoin/releases/tag/v31.4)
-- v32.2: Bitcoin Core 32.2 final (https://github.com/bitcoin/bitcoin/releases/tag/v32.2)
+- v30.6: Bitcoin Core 30.6 final (https://github.com/bitcoin/bitcoin/releases/tag/v30.6)
+- Bitcoin developers propose new ways to protect BTC without retiring existing security (https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security)
+- Live updates: Bitcoin is heading for its first-ever back-to-back annual loss (https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss)
+- Bitcoin is again struggling to join the Wall Street recovery. Here's why (https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why)
+- Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month (https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month)
 
 Notice: Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>

@@ -3,20 +3,20 @@
   "run_status": "completed",
   "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "brief": {
-    "brief_id": "brief-20261221",
-    "date_key": "20261221",
-    "generated_at": "2026-12-21T01:45:18Z",
+    "brief_id": "brief-20261222",
+    "date_key": "20261222",
+    "generated_at": "2026-12-22T03:38:28Z",
     "timezone": "Asia/Manila",
     "liquidity_preset": "Moderate",
     "ai_provider": "deterministic_fallback",
     "ai_is_llm": false,
     "market_context": [
       "Equities: no equity snapshots available in this window.",
-      "Crypto 24/7 (25 tracked): BTC -2.15%; top-universe avg -1.62% as of 2026-12-21T01:45:18Z."
+      "Crypto 24/7 (24 tracked): BTC -0.05%; top-universe avg -0.99% as of 2026-12-22T03:38:28Z."
     ],
     "yesterday_results": {
       "stat_key": "overall",
-      "total_signals": 0,
+      "total_signals": 1,
       "scored_signals": 0,
       "expired_signals": 0,
       "invalidated_signals": 0,
@@ -24,26 +24,26 @@
       "avg_relative_return_pct": 0.0,
       "avg_mfe_pct": 0.0,
       "avg_mae_pct": 0.0,
-      "updated_at": "2026-12-20T01:36:12Z",
+      "updated_at": "2026-12-21T01:45:24Z",
       "direction_accuracy_pct": null,
-      "invalidation_rate_pct": null,
+      "invalidation_rate_pct": 0.0,
       "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
     },
     "targets": [
       {
-        "id": "t24-20261221-BTC",
+        "id": "t24-20261222-BTC",
         "asset": {
           "name": "Bitcoin",
           "ticker": "BTC",
           "class": "crypto",
           "venue": "CoinGecko Aggregated Spot"
         },
-        "published_at": "2026-12-21T01:45:18Z",
+        "published_at": "2026-12-22T03:38:28Z",
         "window": {
-          "start": "2026-12-20T01:45:18Z",
-          "end": "2026-12-21T01:45:18Z"
+          "start": "2026-12-21T03:38:28Z",
+          "end": "2026-12-22T03:38:28Z"
         },
-        "data_as_of": "2026-12-21T01:44:54Z",
+        "data_as_of": "2026-12-22T03:36:51Z",
         "reference_price": {
           "value": null,
           "currency": "USD",
@@ -52,22 +52,22 @@
         "session_status": "continuous",
         "classification": "Catalyst-driven",
         "direction": "neutral-volatile",
-        "opportunity_score": 68.1,
+        "opportunity_score": 60.6,
         "risk_score": 18.0,
         "confidence": "high",
         "catalyst": {
-          "summary": "v31.4: Bitcoin Core 31.4 final",
+          "summary": "v30.6: Bitcoin Core 30.6 final",
           "verified": true
         },
         "supporting": [
-          "Modest 24h/1d price change (-2.15%); range-bound action.",
-          "Catalyst (verified primary-source event): v31.4: Bitcoin Core 31.4 final [github_releases].",
-          "3 related events logged in rolling 24h window."
+          "Modest 24h/1d price change (-0.05%); range-bound action.",
+          "Catalyst (verified primary-source event): v30.6: Bitcoin Core 30.6 final [github_releases].",
+          "5 related events logged in rolling 24h window."
         ],
         "contradicting": [
-          "Below-average relative volume (0.35x baseline) weakens conviction."
+          "Below-average relative volume (0.59x baseline) weakens conviction."
         ],
-        "summary": "Bitcoin (BTC) moved -2.15% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 68/100, risk 18/100). Primary driver: v31.4: Bitcoin Core 31.4 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
+        "summary": "Bitcoin (BTC) moved -0.05% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 61/100, risk 18/100). Primary driver: v30.6: Bitcoin Core 30.6 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
         "invalidation": [
           "Range resolution against catalyst direction on rising volume invalidates thesis.",
           "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
@@ -77,48 +77,62 @@
           {
             "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
             "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-21T01:45:18Z",
+            "retrieved_at": "2026-12-22T03:38:28Z",
             "source_id": "coingecko_crypto",
             "tier": "secondary"
           },
           {
-            "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-            "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-            "retrieved_at": "2026-12-21T01:45:18Z",
+            "title": "v30.6: Bitcoin Core 30.6 final",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "github_releases",
+            "tier": "primary"
+          },
+          {
+            "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+            "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+            "retrieved_at": "2026-12-22T03:38:28Z",
             "source_id": "coindesk_rss",
             "tier": "secondary"
           },
           {
-            "title": "v31.4: Bitcoin Core 31.4 final",
-            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
-            "retrieved_at": "2026-12-21T01:45:18Z",
-            "source_id": "github_releases",
-            "tier": "primary"
+            "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
           },
           {
-            "title": "v32.2: Bitcoin Core 32.2 final",
-            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
-            "retrieved_at": "2026-12-21T01:45:18Z",
-            "source_id": "github_releases",
-            "tier": "primary"
+            "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
+          },
+          {
+            "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
           }
         ],
-        "expires_at": "2026-12-28T01:45:18Z",
+        "expires_at": "2026-12-29T03:38:28Z",
         "revisions": [],
         "evaluation": "pending",
         "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
         "freshness": {
           "status": "fresh",
           "is_stale": false,
-          "age_minutes": 0.4,
+          "age_minutes": 1.6,
           "limit_minutes": 90,
-          "note": "Data age 0.4m vs freshness limit 90m."
+          "note": "Data age 1.6m vs freshness limit 90m."
         },
         "score_breakdown": {
-          "technical_strength": 33.0,
+          "technical_strength": 27.1,
           "catalyst_significance": 96.0,
-          "volume_and_liquidity": 67.0,
-          "target_account_activity": 90.0,
+          "volume_and_liquidity": 71.8,
+          "target_account_activity": 45.0,
           "persistence_7d": 31.0,
           "evidence_quality": 92.0
         },
@@ -132,73 +146,13 @@
     ],
     "risk_alerts": [],
     "no_strong_signals": true,
-    "no_signal_reason": "No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 21 blocked by gate/risk/freshness/liquidity filters).",
-    "gated_out_count": 21,
+    "no_signal_reason": "No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).",
+    "gated_out_count": 23,
     "gated_out_sample": [
       {
-        "id": "t24-20261221-NEAR",
-        "ticker": "NEAR",
-        "opportunity_score": 38.8,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261221-UNI",
-        "ticker": "UNI",
-        "opportunity_score": 33.5,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261221-XLM",
-        "ticker": "XLM",
-        "opportunity_score": 34.8,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261221-DOGE",
-        "ticker": "DOGE",
-        "opportunity_score": 33.9,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261221-AVAX",
-        "ticker": "AVAX",
-        "opportunity_score": 33.7,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261221-WBT",
-        "ticker": "WBT",
-        "opportunity_score": 33.7,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261221-ETH",
+        "id": "t24-20261222-ETH",
         "ticker": "ETH",
-        "opportunity_score": 30.5,
+        "opportunity_score": 44.3,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -206,9 +160,9 @@
         ]
       },
       {
-        "id": "t24-20261221-SOL",
-        "ticker": "SOL",
-        "opportunity_score": 29.8,
+        "id": "t24-20261222-NEAR",
+        "ticker": "NEAR",
+        "opportunity_score": 39.4,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -216,7 +170,57 @@
         ]
       },
       {
-        "id": "t24-20261221-RLUSD",
+        "id": "t24-20261222-CC",
+        "ticker": "CC",
+        "opportunity_score": 39.1,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261222-ZEC",
+        "ticker": "ZEC",
+        "opportunity_score": 32.3,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261222-ADA",
+        "ticker": "ADA",
+        "opportunity_score": 34.1,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261222-AVAX",
+        "ticker": "AVAX",
+        "opportunity_score": 33.8,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261222-LTC",
+        "ticker": "LTC",
+        "opportunity_score": 33.2,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261222-RLUSD",
         "ticker": "RLUSD",
         "opportunity_score": 31.9,
         "risk_score": 18.0,
@@ -226,9 +230,19 @@
         ]
       },
       {
-        "id": "t24-20261221-ADA",
-        "ticker": "ADA",
-        "opportunity_score": 32.7,
+        "id": "t24-20261222-XLM",
+        "ticker": "XLM",
+        "opportunity_score": 33.9,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261222-HYPE",
+        "ticker": "HYPE",
+        "opportunity_score": 30.9,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -239,7 +253,7 @@
     "validation_rejections": [],
     "stopped_mid_run_reason": null,
     "budget_meter": {
-      "date_key": "20261221",
+      "date_key": "20261222",
       "daily_cap_usd": 5.0,
       "daily_spent_usd": 0.0,
       "daily_remaining_usd": 5.0,
@@ -258,25 +272,25 @@
       "status": "ok",
       "inform_before_moving": false,
       "message": "Within budget: projected run $0.0000 (0.0% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-      "updated_at": "2026-12-21T01:45:24Z"
+      "updated_at": "2026-12-22T03:38:34Z"
     },
     "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently."
   },
   "targets": [
     {
-      "id": "t24-20261221-BTC",
+      "id": "t24-20261222-BTC",
       "asset": {
         "name": "Bitcoin",
         "ticker": "BTC",
         "class": "crypto",
         "venue": "CoinGecko Aggregated Spot"
       },
-      "published_at": "2026-12-21T01:45:18Z",
+      "published_at": "2026-12-22T03:38:28Z",
       "window": {
-        "start": "2026-12-20T01:45:18Z",
-        "end": "2026-12-21T01:45:18Z"
+        "start": "2026-12-21T03:38:28Z",
+        "end": "2026-12-22T03:38:28Z"
       },
-      "data_as_of": "2026-12-21T01:44:54Z",
+      "data_as_of": "2026-12-22T03:36:51Z",
       "reference_price": {
         "value": null,
         "currency": "USD",
@@ -285,22 +299,22 @@
       "session_status": "continuous",
       "classification": "Catalyst-driven",
       "direction": "neutral-volatile",
-      "opportunity_score": 68.1,
+      "opportunity_score": 60.6,
       "risk_score": 18.0,
       "confidence": "high",
       "catalyst": {
-        "summary": "v31.4: Bitcoin Core 31.4 final",
+        "summary": "v30.6: Bitcoin Core 30.6 final",
         "verified": true
       },
       "supporting": [
-        "Modest 24h/1d price change (-2.15%); range-bound action.",
-        "Catalyst (verified primary-source event): v31.4: Bitcoin Core 31.4 final [github_releases].",
-        "3 related events logged in rolling 24h window."
+        "Modest 24h/1d price change (-0.05%); range-bound action.",
+        "Catalyst (verified primary-source event): v30.6: Bitcoin Core 30.6 final [github_releases].",
+        "5 related events logged in rolling 24h window."
       ],
       "contradicting": [
-        "Below-average relative volume (0.35x baseline) weakens conviction."
+        "Below-average relative volume (0.59x baseline) weakens conviction."
       ],
-      "summary": "Bitcoin (BTC) moved -2.15% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 68/100, risk 18/100). Primary driver: v31.4: Bitcoin Core 31.4 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
+      "summary": "Bitcoin (BTC) moved -0.05% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 61/100, risk 18/100). Primary driver: v30.6: Bitcoin Core 30.6 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
       "invalidation": [
         "Range resolution against catalyst direction on rising volume invalidates thesis.",
         "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
@@ -310,48 +324,62 @@
         {
           "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "retrieved_at": "2026-12-21T01:45:18Z",
+          "retrieved_at": "2026-12-22T03:38:28Z",
           "source_id": "coingecko_crypto",
           "tier": "secondary"
         },
         {
-          "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-          "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-          "retrieved_at": "2026-12-21T01:45:18Z",
+          "title": "v30.6: Bitcoin Core 30.6 final",
+          "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+          "retrieved_at": "2026-12-22T03:38:28Z",
+          "source_id": "github_releases",
+          "tier": "primary"
+        },
+        {
+          "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+          "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+          "retrieved_at": "2026-12-22T03:38:28Z",
           "source_id": "coindesk_rss",
           "tier": "secondary"
         },
         {
-          "title": "v31.4: Bitcoin Core 31.4 final",
-          "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
-          "retrieved_at": "2026-12-21T01:45:18Z",
-          "source_id": "github_releases",
-          "tier": "primary"
+          "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+          "retrieved_at": "2026-12-22T03:38:28Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
         },
         {
-          "title": "v32.2: Bitcoin Core 32.2 final",
-          "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
-          "retrieved_at": "2026-12-21T01:45:18Z",
-          "source_id": "github_releases",
-          "tier": "primary"
+          "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+          "retrieved_at": "2026-12-22T03:38:28Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
+        },
+        {
+          "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+          "retrieved_at": "2026-12-22T03:38:28Z",
+          "source_id": "coindesk_rss",
+          "tier": "secondary"
         }
       ],
-      "expires_at": "2026-12-28T01:45:18Z",
+      "expires_at": "2026-12-29T03:38:28Z",
       "revisions": [],
       "evaluation": "pending",
       "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
       "freshness": {
         "status": "fresh",
         "is_stale": false,
-        "age_minutes": 0.4,
+        "age_minutes": 1.6,
         "limit_minutes": 90,
-        "note": "Data age 0.4m vs freshness limit 90m."
+        "note": "Data age 1.6m vs freshness limit 90m."
       },
       "score_breakdown": {
-        "technical_strength": 33.0,
+        "technical_strength": 27.1,
         "catalyst_significance": 96.0,
-        "volume_and_liquidity": 67.0,
-        "target_account_activity": 90.0,
+        "volume_and_liquidity": 71.8,
+        "target_account_activity": 45.0,
         "persistence_7d": 31.0,
         "evidence_quality": 92.0
       },
@@ -366,24 +394,24 @@
   "risk_alerts": [],
   "ticker": [
     {
-      "id": "t24-20261221-BTC",
+      "id": "t24-20261222-BTC",
       "bucket": "daily_brief",
       "rank": 1,
-      "ticker_line": "[1] BTC \u00b7 neutral-volatile \u00b7 high \u00b7 68/18 \u00b7 v31.4: Bitcoin Core 31.4 final",
+      "ticker_line": "[1] BTC \u00b7 neutral-volatile \u00b7 high \u00b7 61/18 \u00b7 v30.6: Bitcoin Core 30.6 final",
       "record": {
-        "id": "t24-20261221-BTC",
+        "id": "t24-20261222-BTC",
         "asset": {
           "name": "Bitcoin",
           "ticker": "BTC",
           "class": "crypto",
           "venue": "CoinGecko Aggregated Spot"
         },
-        "published_at": "2026-12-21T01:45:18Z",
+        "published_at": "2026-12-22T03:38:28Z",
         "window": {
-          "start": "2026-12-20T01:45:18Z",
-          "end": "2026-12-21T01:45:18Z"
+          "start": "2026-12-21T03:38:28Z",
+          "end": "2026-12-22T03:38:28Z"
         },
-        "data_as_of": "2026-12-21T01:44:54Z",
+        "data_as_of": "2026-12-22T03:36:51Z",
         "reference_price": {
           "value": null,
           "currency": "USD",
@@ -392,22 +420,22 @@
         "session_status": "continuous",
         "classification": "Catalyst-driven",
         "direction": "neutral-volatile",
-        "opportunity_score": 68.1,
+        "opportunity_score": 60.6,
         "risk_score": 18.0,
         "confidence": "high",
         "catalyst": {
-          "summary": "v31.4: Bitcoin Core 31.4 final",
+          "summary": "v30.6: Bitcoin Core 30.6 final",
           "verified": true
         },
         "supporting": [
-          "Modest 24h/1d price change (-2.15%); range-bound action.",
-          "Catalyst (verified primary-source event): v31.4: Bitcoin Core 31.4 final [github_releases].",
-          "3 related events logged in rolling 24h window."
+          "Modest 24h/1d price change (-0.05%); range-bound action.",
+          "Catalyst (verified primary-source event): v30.6: Bitcoin Core 30.6 final [github_releases].",
+          "5 related events logged in rolling 24h window."
         ],
         "contradicting": [
-          "Below-average relative volume (0.35x baseline) weakens conviction."
+          "Below-average relative volume (0.59x baseline) weakens conviction."
         ],
-        "summary": "Bitcoin (BTC) moved -2.15% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 68/100, risk 18/100). Primary driver: v31.4: Bitcoin Core 31.4 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
+        "summary": "Bitcoin (BTC) moved -0.05% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 61/100, risk 18/100). Primary driver: v30.6: Bitcoin Core 30.6 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
         "invalidation": [
           "Range resolution against catalyst direction on rising volume invalidates thesis.",
           "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
@@ -417,48 +445,62 @@
           {
             "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
             "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-21T01:45:18Z",
+            "retrieved_at": "2026-12-22T03:38:28Z",
             "source_id": "coingecko_crypto",
             "tier": "secondary"
           },
           {
-            "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-            "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-            "retrieved_at": "2026-12-21T01:45:18Z",
+            "title": "v30.6: Bitcoin Core 30.6 final",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "github_releases",
+            "tier": "primary"
+          },
+          {
+            "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+            "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+            "retrieved_at": "2026-12-22T03:38:28Z",
             "source_id": "coindesk_rss",
             "tier": "secondary"
           },
           {
-            "title": "v31.4: Bitcoin Core 31.4 final",
-            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v31.4",
-            "retrieved_at": "2026-12-21T01:45:18Z",
-            "source_id": "github_releases",
-            "tier": "primary"
+            "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
           },
           {
-            "title": "v32.2: Bitcoin Core 32.2 final",
-            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.2",
-            "retrieved_at": "2026-12-21T01:45:18Z",
-            "source_id": "github_releases",
-            "tier": "primary"
+            "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
+          },
+          {
+            "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+            "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+            "retrieved_at": "2026-12-22T03:38:28Z",
+            "source_id": "coindesk_rss",
+            "tier": "secondary"
           }
         ],
-        "expires_at": "2026-12-28T01:45:18Z",
+        "expires_at": "2026-12-29T03:38:28Z",
         "revisions": [],
         "evaluation": "pending",
         "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
         "freshness": {
           "status": "fresh",
           "is_stale": false,
-          "age_minutes": 0.4,
+          "age_minutes": 1.6,
           "limit_minutes": 90,
-          "note": "Data age 0.4m vs freshness limit 90m."
+          "note": "Data age 1.6m vs freshness limit 90m."
         },
         "score_breakdown": {
-          "technical_strength": 33.0,
+          "technical_strength": 27.1,
           "catalyst_significance": 96.0,
-          "volume_and_liquidity": 67.0,
-          "target_account_activity": 90.0,
+          "volume_and_liquidity": 71.8,
+          "target_account_activity": 45.0,
           "persistence_7d": 31.0,
           "evidence_quality": 92.0
         },
@@ -481,7 +523,7 @@
     "preset": "moderate"
   },
   "budget_meter": {
-    "date_key": "20261221",
+    "date_key": "20261222",
     "daily_cap_usd": 5.0,
     "daily_spent_usd": 0.0,
     "daily_remaining_usd": 5.0,
@@ -500,7 +542,7 @@
     "status": "ok",
     "inform_before_moving": false,
     "message": "Within budget: projected run $0.0729 (1.5% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-    "updated_at": "2026-12-21T01:45:24Z"
+    "updated_at": "2026-12-22T03:38:34Z"
   },
   "aggregate_eval": {
     "stat_key": "overall",
@@ -512,7 +554,7 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-21T01:45:24Z",
+    "updated_at": "2026-12-22T03:38:34Z",
     "direction_accuracy_pct": null,
     "invalidation_rate_pct": 0.0,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
