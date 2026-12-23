@@ -1,28 +1,28 @@
 {
   "windows": {
-    "reference_time": "2026-12-22T03:38:34Z",
-    "primary_start": "2026-12-21T03:38:34Z",
-    "primary_end": "2026-12-22T03:38:34Z",
-    "context_start": "2026-12-15T03:38:34Z",
-    "context_end": "2026-12-22T03:38:34Z",
-    "retention_cutoff": "2026-12-15T03:38:34Z"
+    "reference_time": "2026-12-23T03:00:38Z",
+    "primary_start": "2026-12-22T03:00:38Z",
+    "primary_end": "2026-12-23T03:00:38Z",
+    "context_start": "2026-12-16T03:00:38Z",
+    "context_end": "2026-12-23T03:00:38Z",
+    "retention_cutoff": "2026-12-16T03:00:38Z"
   },
   "retention_days": 7,
   "signals": [
     {
-      "id": "t24-20261222-BTC",
+      "id": "t24-20261223-ETH",
       "asset": {
-        "name": "Bitcoin",
-        "ticker": "BTC",
+        "name": "Ethereum",
+        "ticker": "ETH",
         "class": "crypto",
         "venue": "CoinGecko Aggregated Spot"
       },
-      "published_at": "2026-12-22T03:38:28Z",
+      "published_at": "2026-12-23T03:00:32Z",
       "window": {
-        "start": "2026-12-21T03:38:28Z",
-        "end": "2026-12-22T03:38:28Z"
+        "start": "2026-12-22T03:00:32Z",
+        "end": "2026-12-23T03:00:32Z"
       },
-      "data_as_of": "2026-12-22T03:36:51Z",
+      "data_as_of": "2026-12-23T02:59:55Z",
       "reference_price": {
         "value": null,
         "currency": "USD",
@@ -30,23 +30,21 @@
       },
       "session_status": "continuous",
       "classification": "Catalyst-driven",
-      "direction": "neutral-volatile",
-      "opportunity_score": 60.6,
+      "direction": "bullish",
+      "opportunity_score": 64.2,
       "risk_score": 18.0,
       "confidence": "high",
       "catalyst": {
-        "summary": "v30.6: Bitcoin Core 30.6 final",
+        "summary": "Beacon Optics (v1.17.12)",
         "verified": true
       },
       "supporting": [
-        "Modest 24h/1d price change (-0.05%); range-bound action.",
-        "Catalyst (verified primary-source event): v30.6: Bitcoin Core 30.6 final [github_releases].",
-        "5 related events logged in rolling 24h window."
+        "Modest 24h/1d price change (+1.39%); range-bound action.",
+        "Catalyst (verified primary-source event): Beacon Optics (v1.17.12) [github_releases].",
+        "3 related events logged in rolling 24h window."
       ],
-      "contradicting": [
-        "Below-average relative volume (0.59x baseline) weakens conviction."
-      ],
-      "summary": "Bitcoin (BTC) moved -0.05% over the 24h window with a catalyst-driven setup (neutral-volatile bias; opp 61/100, risk 18/100). Primary driver: v30.6: Bitcoin Core 30.6 final. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
+      "contradicting": [],
+      "summary": "Ethereum (ETH) moved +1.39% over the 24h window with a catalyst-driven setup (bullish bias; opp 64/100, risk 18/100). Primary driver: Beacon Optics (v1.17.12). Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
       "invalidation": [
         "Range resolution against catalyst direction on rising volume invalidates thesis.",
         "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
@@ -54,63 +52,49 @@
       "upcoming_events": [],
       "sources": [
         {
-          "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "retrieved_at": "2026-12-22T03:38:28Z",
+          "title": "CoinGecko 24h Market Data for Ethereum (ETH)",
+          "url": "https://www.coingecko.com/en/coins/ethereum",
+          "retrieved_at": "2026-12-23T03:00:32Z",
           "source_id": "coingecko_crypto",
           "tier": "secondary"
         },
         {
-          "title": "v30.6: Bitcoin Core 30.6 final",
-          "url": "https://github.com/bitcoin/bitcoin/releases/tag/v30.6",
-          "retrieved_at": "2026-12-22T03:38:28Z",
+          "title": "Beacon Optics (v1.17.12)",
+          "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
+          "retrieved_at": "2026-12-23T03:00:32Z",
           "source_id": "github_releases",
           "tier": "primary"
         },
         {
-          "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-          "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-          "retrieved_at": "2026-12-22T03:38:28Z",
+          "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+          "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+          "retrieved_at": "2026-12-23T03:00:32Z",
           "source_id": "coindesk_rss",
           "tier": "secondary"
         },
         {
-          "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-          "retrieved_at": "2026-12-22T03:38:28Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-          "retrieved_at": "2026-12-22T03:38:28Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-          "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-          "retrieved_at": "2026-12-22T03:38:28Z",
+          "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+          "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+          "retrieved_at": "2026-12-23T03:00:32Z",
           "source_id": "coindesk_rss",
           "tier": "secondary"
         }
       ],
-      "expires_at": "2026-12-29T03:38:28Z",
+      "expires_at": "2026-12-30T03:00:32Z",
       "revisions": [],
       "evaluation": "pending",
       "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
       "freshness": {
         "status": "fresh",
         "is_stale": false,
-        "age_minutes": 1.6,
+        "age_minutes": 0.6,
         "limit_minutes": 90,
-        "note": "Data age 1.6m vs freshness limit 90m."
+        "note": "Data age 0.6m vs freshness limit 90m."
       },
       "score_breakdown": {
-        "technical_strength": 27.1,
-        "catalyst_significance": 96.0,
-        "volume_and_liquidity": 71.8,
+        "technical_strength": 38.9,
+        "catalyst_significance": 94.0,
+        "volume_and_liquidity": 79.4,
         "target_account_activity": 45.0,
         "persistence_7d": 31.0,
         "evidence_quality": 92.0
@@ -134,7 +118,7 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-22T03:38:34Z",
+    "updated_at": "2026-12-23T03:00:38Z",
     "direction_accuracy_pct": null,
     "invalidation_rate_pct": 0.0,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
