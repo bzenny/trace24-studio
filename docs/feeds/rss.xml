@@ -5,25 +5,25 @@
     <link>https://bzenny.github.io/trace24-studio</link>
     <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:59:04 +0000</lastBuildDate>
     <item>
-      <title>Daily Brief (20261223): No strong signals today</title>
-      <guid isPermaLink="false">trace24:brief-20261223:nosignal</guid>
+      <title>Daily Brief (20261224): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20261224:nosignal</guid>
       <link>https://bzenny.github.io/trace24-studio/#targets</link>
-      <pubDate>Wed, 23 Dec 2026 03:00:32 +0000</pubDate>
-      <description>No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
+      <pubDate>Thu, 24 Dec 2026 02:58:59 +0000</pubDate>
+      <description>No strong signals today: only 2 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).
 
 Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>
     <item>
-      <title>[1] ETH · bullish · high · 64/18 · Beacon Optics (v1.17.12)</title>
-      <guid isPermaLink="false">t24-20261223-ETH</guid>
-      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261223-ETH</link>
+      <title>[1] ETH · bullish · high · 62/18 · Beacon Optics (v1.17.12)</title>
+      <guid isPermaLink="false">t24-20261224-ETH</guid>
+      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261224-ETH</link>
       <category>Daily Brief</category>
-      <pubDate>Wed, 23 Dec 2026 03:00:32 +0000</pubDate>
-      <description>Ethereum (ETH) moved +1.39% over the 24h window with a catalyst-driven setup (bullish bias; opp 64/100, risk 18/100). Primary driver: Beacon Optics (v1.17.12). Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
+      <pubDate>Thu, 24 Dec 2026 02:58:59 +0000</pubDate>
+      <description>Ethereum (ETH) moved +0.63% over the 24h window with a catalyst-driven setup (bullish bias; opp 62/100, risk 18/100). Primary driver: Beacon Optics (v1.17.12). Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
 
-Classification: Catalyst-driven | Direction: bullish | Opportunity: 64.2/100 | Risk: 18.0/100 | Confidence: high
+Classification: Catalyst-driven | Direction: bullish | Opportunity: 62.0/100 | Risk: 18.0/100 | Confidence: high
 Invalidation:
 - Range resolution against catalyst direction on rising volume invalidates thesis.
 - Official retraction, adverse regulatory filing, or contradicting primary-source disclosure.
@@ -31,8 +31,30 @@ Invalidation:
 Sources:
 - CoinGecko 24h Market Data for Ethereum (ETH) (https://www.coingecko.com/en/coins/ethereum)
 - Beacon Optics (v1.17.12) (https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12)
-- VanEck targets fintechs, stablecoin firms with new tokenized money market fund (https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund)
-- Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years (https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years)
+- Ethereum's plan to survive quantum computers favors its biggest ETH stakers (https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers)
+
+Notice: Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
+    </item>
+    <item>
+      <title>[2] BTC · bearish · medium · 53/18 · Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand</title>
+      <guid isPermaLink="false">t24-20261224-BTC</guid>
+      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261224-BTC</link>
+      <category>Daily Brief</category>
+      <pubDate>Thu, 24 Dec 2026 02:58:59 +0000</pubDate>
+      <description>Bitcoin (BTC) moved -0.16% over the 24h window with a catalyst-driven setup (bearish bias; opp 53/100, risk 18/100). Primary driver: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand. Risk assessment flags 2 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
+
+Classification: Catalyst-driven | Direction: bearish | Opportunity: 53.3/100 | Risk: 18.0/100 | Confidence: medium
+Invalidation:
+- Range resolution against catalyst direction on rising volume invalidates thesis.
+- Official retraction, adverse regulatory filing, or contradicting primary-source disclosure.
+
+Sources:
+- CoinGecko 24h Market Data for Bitcoin (BTC) (https://www.coingecko.com/en/coins/bitcoin)
+- Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand (https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html)
+- Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes (https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data)
+- Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears (https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears)
+- Inside Claude's review of bitcoin's quantum defenses and the gaps it found (https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers)
+- Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story. (https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story)
 
 Notice: Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>

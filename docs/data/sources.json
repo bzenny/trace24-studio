@@ -173,10 +173,10 @@
       "category": "target_accounts",
       "status": "ok",
       "item_count": 1,
-      "latency_ms": 1008.8,
+      "latency_ms": 1058.8,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:37Z",
-      "expires_at": "2026-12-30T03:00:37Z"
+      "checked_at": "2026-12-24T02:59:03Z",
+      "expires_at": "2026-12-31T02:59:03Z"
     },
     "sec_edgar": {
       "id": 5,
@@ -184,21 +184,21 @@
       "category": "news",
       "status": "empty",
       "item_count": 0,
-      "latency_ms": 545.3,
+      "latency_ms": 594.6,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:36Z",
-      "expires_at": "2026-12-30T03:00:36Z"
+      "checked_at": "2026-12-24T02:59:02Z",
+      "expires_at": "2026-12-31T02:59:02Z"
     },
     "coindesk_rss": {
       "id": 6,
       "source_id": "coindesk_rss",
       "category": "news",
       "status": "ok",
-      "item_count": 13,
-      "latency_ms": 85.4,
+      "item_count": 6,
+      "latency_ms": 112.9,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:36Z",
-      "expires_at": "2026-12-30T03:00:36Z"
+      "checked_at": "2026-12-24T02:59:02Z",
+      "expires_at": "2026-12-31T02:59:02Z"
     },
     "cnbc_rss": {
       "id": 7,
@@ -206,10 +206,10 @@
       "category": "news",
       "status": "ok",
       "item_count": 28,
-      "latency_ms": 333.0,
+      "latency_ms": 199.0,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:36Z",
-      "expires_at": "2026-12-30T03:00:36Z"
+      "checked_at": "2026-12-24T02:59:02Z",
+      "expires_at": "2026-12-31T02:59:02Z"
     },
     "bluesky_accounts": {
       "id": 8,
@@ -217,10 +217,10 @@
       "category": "target_accounts",
       "status": "ok",
       "item_count": 10,
-      "latency_ms": 217.8,
+      "latency_ms": 137.9,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:36Z",
-      "expires_at": "2026-12-30T03:00:36Z"
+      "checked_at": "2026-12-24T02:59:02Z",
+      "expires_at": "2026-12-31T02:59:02Z"
     },
     "coinbase_spot": {
       "id": 3,
@@ -228,10 +228,10 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 8,
-      "latency_ms": 2093.2,
+      "latency_ms": 2126.6,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:35Z",
-      "expires_at": "2026-12-30T03:00:35Z"
+      "checked_at": "2026-12-24T02:59:01Z",
+      "expires_at": "2026-12-31T02:59:01Z"
     },
     "hyperliquid_perps": {
       "id": 4,
@@ -239,21 +239,10 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 235,
-      "latency_ms": 551.7,
+      "latency_ms": 137.9,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:35Z",
-      "expires_at": "2026-12-30T03:00:35Z"
-    },
-    "coingecko_crypto": {
-      "id": 2,
-      "source_id": "coingecko_crypto",
-      "category": "crypto",
-      "status": "ok",
-      "item_count": 25,
-      "latency_ms": 138.8,
-      "error_message": null,
-      "checked_at": "2026-12-23T03:00:33Z",
-      "expires_at": "2026-12-30T03:00:33Z"
+      "checked_at": "2026-12-24T02:59:01Z",
+      "expires_at": "2026-12-31T02:59:01Z"
     },
     "finnhub_equities": {
       "id": 1,
@@ -263,8 +252,19 @@
       "item_count": 0,
       "latency_ms": 0.0,
       "error_message": null,
-      "checked_at": "2026-12-23T03:00:32Z",
-      "expires_at": "2026-12-30T03:00:32Z"
+      "checked_at": "2026-12-24T02:58:59Z",
+      "expires_at": "2026-12-31T02:58:59Z"
+    },
+    "coingecko_crypto": {
+      "id": 2,
+      "source_id": "coingecko_crypto",
+      "category": "crypto",
+      "status": "ok",
+      "item_count": 25,
+      "latency_ms": 199.3,
+      "error_message": null,
+      "checked_at": "2026-12-24T02:58:59Z",
+      "expires_at": "2026-12-31T02:58:59Z"
     }
   },
   "config_summary": {
