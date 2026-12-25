@@ -171,45 +171,34 @@
       "id": 9,
       "source_id": "github_releases",
       "category": "target_accounts",
-      "status": "ok",
-      "item_count": 1,
-      "latency_ms": 1058.8,
-      "error_message": null,
-      "checked_at": "2026-12-24T02:59:03Z",
-      "expires_at": "2026-12-31T02:59:03Z"
-    },
-    "sec_edgar": {
-      "id": 5,
-      "source_id": "sec_edgar",
-      "category": "news",
       "status": "empty",
       "item_count": 0,
-      "latency_ms": 594.6,
+      "latency_ms": 872.3,
       "error_message": null,
-      "checked_at": "2026-12-24T02:59:02Z",
-      "expires_at": "2026-12-31T02:59:02Z"
+      "checked_at": "2026-12-25T02:51:53Z",
+      "expires_at": "2027-01-01T02:51:53Z"
     },
     "coindesk_rss": {
       "id": 6,
       "source_id": "coindesk_rss",
       "category": "news",
       "status": "ok",
-      "item_count": 6,
-      "latency_ms": 112.9,
+      "item_count": 5,
+      "latency_ms": 92.9,
       "error_message": null,
-      "checked_at": "2026-12-24T02:59:02Z",
-      "expires_at": "2026-12-31T02:59:02Z"
+      "checked_at": "2026-12-25T02:51:52Z",
+      "expires_at": "2027-01-01T02:51:52Z"
     },
     "cnbc_rss": {
       "id": 7,
       "source_id": "cnbc_rss",
       "category": "news",
       "status": "ok",
-      "item_count": 28,
-      "latency_ms": 199.0,
+      "item_count": 18,
+      "latency_ms": 152.0,
       "error_message": null,
-      "checked_at": "2026-12-24T02:59:02Z",
-      "expires_at": "2026-12-31T02:59:02Z"
+      "checked_at": "2026-12-25T02:51:52Z",
+      "expires_at": "2027-01-01T02:51:52Z"
     },
     "bluesky_accounts": {
       "id": 8,
@@ -217,21 +206,10 @@
       "category": "target_accounts",
       "status": "ok",
       "item_count": 10,
-      "latency_ms": 137.9,
+      "latency_ms": 106.0,
       "error_message": null,
-      "checked_at": "2026-12-24T02:59:02Z",
-      "expires_at": "2026-12-31T02:59:02Z"
-    },
-    "coinbase_spot": {
-      "id": 3,
-      "source_id": "coinbase_spot",
-      "category": "crypto",
-      "status": "ok",
-      "item_count": 8,
-      "latency_ms": 2126.6,
-      "error_message": null,
-      "checked_at": "2026-12-24T02:59:01Z",
-      "expires_at": "2026-12-31T02:59:01Z"
+      "checked_at": "2026-12-25T02:51:52Z",
+      "expires_at": "2027-01-01T02:51:52Z"
     },
     "hyperliquid_perps": {
       "id": 4,
@@ -239,10 +217,32 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 235,
-      "latency_ms": 137.9,
+      "latency_ms": 866.0,
       "error_message": null,
-      "checked_at": "2026-12-24T02:59:01Z",
-      "expires_at": "2026-12-31T02:59:01Z"
+      "checked_at": "2026-12-25T02:51:51Z",
+      "expires_at": "2027-01-01T02:51:51Z"
+    },
+    "sec_edgar": {
+      "id": 5,
+      "source_id": "sec_edgar",
+      "category": "news",
+      "status": "empty",
+      "item_count": 0,
+      "latency_ms": 420.6,
+      "error_message": null,
+      "checked_at": "2026-12-25T02:51:51Z",
+      "expires_at": "2027-01-01T02:51:51Z"
+    },
+    "coinbase_spot": {
+      "id": 3,
+      "source_id": "coinbase_spot",
+      "category": "crypto",
+      "status": "ok",
+      "item_count": 8,
+      "latency_ms": 2133.5,
+      "error_message": null,
+      "checked_at": "2026-12-25T02:51:50Z",
+      "expires_at": "2027-01-01T02:51:50Z"
     },
     "finnhub_equities": {
       "id": 1,
@@ -252,8 +252,8 @@
       "item_count": 0,
       "latency_ms": 0.0,
       "error_message": null,
-      "checked_at": "2026-12-24T02:58:59Z",
-      "expires_at": "2026-12-31T02:58:59Z"
+      "checked_at": "2026-12-25T02:51:48Z",
+      "expires_at": "2027-01-01T02:51:48Z"
     },
     "coingecko_crypto": {
       "id": 2,
@@ -261,10 +261,10 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 25,
-      "latency_ms": 199.3,
+      "latency_ms": 103.8,
       "error_message": null,
-      "checked_at": "2026-12-24T02:58:59Z",
-      "expires_at": "2026-12-31T02:58:59Z"
+      "checked_at": "2026-12-25T02:51:48Z",
+      "expires_at": "2027-01-01T02:51:48Z"
     }
   },
   "config_summary": {

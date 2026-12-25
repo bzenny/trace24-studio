@@ -3,20 +3,20 @@
   "run_status": "completed",
   "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "brief": {
-    "brief_id": "brief-20261224",
-    "date_key": "20261224",
-    "generated_at": "2026-12-24T02:58:59Z",
+    "brief_id": "brief-20261225",
+    "date_key": "20261225",
+    "generated_at": "2026-12-25T02:51:48Z",
     "timezone": "Asia/Manila",
     "liquidity_preset": "Moderate",
     "ai_provider": "deterministic_fallback",
     "ai_is_llm": false,
     "market_context": [
       "Equities: no equity snapshots available in this window.",
-      "Crypto 24/7 (25 tracked): BTC -0.16%; top-universe avg +0.45% as of 2026-12-24T02:58:59Z."
+      "Crypto 24/7 (25 tracked): BTC +4.66%; top-universe avg +2.62% as of 2026-12-25T02:51:48Z."
     ],
     "yesterday_results": {
       "stat_key": "overall",
-      "total_signals": 1,
+      "total_signals": 2,
       "scored_signals": 0,
       "expired_signals": 0,
       "invalidated_signals": 0,
@@ -24,226 +24,21 @@
       "avg_relative_return_pct": 0.0,
       "avg_mfe_pct": 0.0,
       "avg_mae_pct": 0.0,
-      "updated_at": "2026-12-23T03:00:38Z",
+      "updated_at": "2026-12-24T02:59:04Z",
       "direction_accuracy_pct": null,
       "invalidation_rate_pct": 0.0,
       "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
     },
-    "targets": [
-      {
-        "id": "t24-20261224-ETH",
-        "asset": {
-          "name": "Ethereum",
-          "ticker": "ETH",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-24T02:58:59Z",
-        "window": {
-          "start": "2026-12-23T02:58:59Z",
-          "end": "2026-12-24T02:58:59Z"
-        },
-        "data_as_of": "2026-12-24T02:57:44Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bullish",
-        "opportunity_score": 62.0,
-        "risk_score": 18.0,
-        "confidence": "high",
-        "catalyst": {
-          "summary": "Beacon Optics (v1.17.12)",
-          "verified": true
-        },
-        "supporting": [
-          "Modest 24h/1d price change (+0.63%); range-bound action.",
-          "Catalyst (verified primary-source event): Beacon Optics (v1.17.12) [github_releases].",
-          "2 related events logged in rolling 24h window."
-        ],
-        "contradicting": [],
-        "summary": "Ethereum (ETH) moved +0.63% over the 24h window with a catalyst-driven setup (bullish bias; opp 62/100, risk 18/100). Primary driver: Beacon Optics (v1.17.12). Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "invalidation": [
-          "Range resolution against catalyst direction on rising volume invalidates thesis.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Ethereum (ETH)",
-            "url": "https://www.coingecko.com/en/coins/ethereum",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "Beacon Optics (v1.17.12)",
-            "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "github_releases",
-            "tier": "primary"
-          },
-          {
-            "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-            "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2026-12-31T02:58:59Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.3,
-          "limit_minutes": 90,
-          "note": "Data age 1.3m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 36.8,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 78.0,
-          "target_account_activity": 45.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 92.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      },
-      {
-        "id": "t24-20261224-BTC",
-        "asset": {
-          "name": "Bitcoin",
-          "ticker": "BTC",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-24T02:58:59Z",
-        "window": {
-          "start": "2026-12-23T02:58:59Z",
-          "end": "2026-12-24T02:58:59Z"
-        },
-        "data_as_of": "2026-12-24T02:57:44Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bearish",
-        "opportunity_score": 53.3,
-        "risk_score": 18.0,
-        "confidence": "medium",
-        "catalyst": {
-          "summary": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-          "verified": true
-        },
-        "supporting": [
-          "Modest 24h/1d price change (-0.16%); range-bound action.",
-          "Catalyst (verified by 2+ independent sources): Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand [cnbc_rss].",
-          "5 related events logged in rolling 24h window."
-        ],
-        "contradicting": [
-          "Below-average relative volume (0.52x baseline) weakens conviction.",
-          "Short-term move (-0.16%) diverges from multi-day trend (+6.22%)."
-        ],
-        "summary": "Bitcoin (BTC) moved -0.16% over the 24h window with a catalyst-driven setup (bearish bias; opp 53/100, risk 18/100). Primary driver: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand. Risk assessment flags 2 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "invalidation": [
-          "Range resolution against catalyst direction on rising volume invalidates thesis.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-            "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "cnbc_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-            "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-            "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-            "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-            "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2026-12-31T02:58:59Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.3,
-          "limit_minutes": 90,
-          "note": "Data age 1.3m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 27.4,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 70.4,
-          "target_account_activity": 20.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 78.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      }
-    ],
+    "targets": [],
     "risk_alerts": [],
     "no_strong_signals": true,
-    "no_signal_reason": "No strong signals today: only 2 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).",
-    "gated_out_count": 22,
+    "no_signal_reason": "No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 24 blocked by gate/risk/freshness/liquidity filters).",
+    "gated_out_count": 24,
     "gated_out_sample": [
       {
-        "id": "t24-20261224-ZEC",
+        "id": "t24-20261225-ZEC",
         "ticker": "ZEC",
-        "opportunity_score": 34.8,
+        "opportunity_score": 43.2,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -251,9 +46,9 @@
         ]
       },
       {
-        "id": "t24-20261224-UNI",
-        "ticker": "UNI",
-        "opportunity_score": 34.2,
+        "id": "t24-20261225-BTC",
+        "ticker": "BTC",
+        "opportunity_score": 51.7,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -261,9 +56,9 @@
         ]
       },
       {
-        "id": "t24-20261224-XRP",
+        "id": "t24-20261225-XRP",
         "ticker": "XRP",
-        "opportunity_score": 40.8,
+        "opportunity_score": 39.2,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -271,9 +66,9 @@
         ]
       },
       {
-        "id": "t24-20261224-CC",
-        "ticker": "CC",
-        "opportunity_score": 32.8,
+        "id": "t24-20261225-SOL",
+        "ticker": "SOL",
+        "opportunity_score": 45.6,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -281,9 +76,9 @@
         ]
       },
       {
-        "id": "t24-20261224-NEAR",
+        "id": "t24-20261225-NEAR",
         "ticker": "NEAR",
-        "opportunity_score": 32.9,
+        "opportunity_score": 33.7,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -291,7 +86,17 @@
         ]
       },
       {
-        "id": "t24-20261224-RLUSD",
+        "id": "t24-20261225-XLM",
+        "ticker": "XLM",
+        "opportunity_score": 35.1,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20261225-RLUSD",
         "ticker": "RLUSD",
         "opportunity_score": 31.9,
         "risk_score": 18.0,
@@ -301,9 +106,9 @@
         ]
       },
       {
-        "id": "t24-20261224-AVAX",
-        "ticker": "AVAX",
-        "opportunity_score": 33.4,
+        "id": "t24-20261225-CC",
+        "ticker": "CC",
+        "opportunity_score": 36.5,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -311,9 +116,9 @@
         ]
       },
       {
-        "id": "t24-20261224-HYPE",
-        "ticker": "HYPE",
-        "opportunity_score": 30.3,
+        "id": "t24-20261225-UNI",
+        "ticker": "UNI",
+        "opportunity_score": 33.3,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -321,19 +126,9 @@
         ]
       },
       {
-        "id": "t24-20261224-ADA",
-        "ticker": "ADA",
-        "opportunity_score": 32.8,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261224-USDG",
-        "ticker": "USDG",
-        "opportunity_score": 31.9,
+        "id": "t24-20261225-WBT",
+        "ticker": "WBT",
+        "opportunity_score": 34.5,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -344,7 +139,7 @@
     "validation_rejections": [],
     "stopped_mid_run_reason": null,
     "budget_meter": {
-      "date_key": "20261224",
+      "date_key": "20261225",
       "daily_cap_usd": 5.0,
       "daily_spent_usd": 0.0,
       "daily_remaining_usd": 5.0,
@@ -363,435 +158,13 @@
       "status": "ok",
       "inform_before_moving": false,
       "message": "Within budget: projected run $0.0000 (0.0% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-      "updated_at": "2026-12-24T02:59:04Z"
+      "updated_at": "2026-12-25T02:51:53Z"
     },
     "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently."
   },
-  "targets": [
-    {
-      "id": "t24-20261224-ETH",
-      "asset": {
-        "name": "Ethereum",
-        "ticker": "ETH",
-        "class": "crypto",
-        "venue": "CoinGecko Aggregated Spot"
-      },
-      "published_at": "2026-12-24T02:58:59Z",
-      "window": {
-        "start": "2026-12-23T02:58:59Z",
-        "end": "2026-12-24T02:58:59Z"
-      },
-      "data_as_of": "2026-12-24T02:57:44Z",
-      "reference_price": {
-        "value": null,
-        "currency": "USD",
-        "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-      },
-      "session_status": "continuous",
-      "classification": "Catalyst-driven",
-      "direction": "bullish",
-      "opportunity_score": 62.0,
-      "risk_score": 18.0,
-      "confidence": "high",
-      "catalyst": {
-        "summary": "Beacon Optics (v1.17.12)",
-        "verified": true
-      },
-      "supporting": [
-        "Modest 24h/1d price change (+0.63%); range-bound action.",
-        "Catalyst (verified primary-source event): Beacon Optics (v1.17.12) [github_releases].",
-        "2 related events logged in rolling 24h window."
-      ],
-      "contradicting": [],
-      "summary": "Ethereum (ETH) moved +0.63% over the 24h window with a catalyst-driven setup (bullish bias; opp 62/100, risk 18/100). Primary driver: Beacon Optics (v1.17.12). Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-      "invalidation": [
-        "Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-      ],
-      "upcoming_events": [],
-      "sources": [
-        {
-          "title": "CoinGecko 24h Market Data for Ethereum (ETH)",
-          "url": "https://www.coingecko.com/en/coins/ethereum",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coingecko_crypto",
-          "tier": "secondary"
-        },
-        {
-          "title": "Beacon Optics (v1.17.12)",
-          "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "github_releases",
-          "tier": "primary"
-        },
-        {
-          "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-          "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        }
-      ],
-      "expires_at": "2026-12-31T02:58:59Z",
-      "revisions": [],
-      "evaluation": "pending",
-      "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "freshness": {
-        "status": "fresh",
-        "is_stale": false,
-        "age_minutes": 1.3,
-        "limit_minutes": 90,
-        "note": "Data age 1.3m vs freshness limit 90m."
-      },
-      "score_breakdown": {
-        "technical_strength": 36.8,
-        "catalyst_significance": 88.0,
-        "volume_and_liquidity": 78.0,
-        "target_account_activity": 45.0,
-        "persistence_7d": 31.0,
-        "evidence_quality": 92.0
-      },
-      "analyst_providers": {
-        "technical": "deterministic_fallback",
-        "catalyst": "deterministic_fallback",
-        "risk": "deterministic_fallback"
-      },
-      "_feed_bucket": "daily_brief"
-    },
-    {
-      "id": "t24-20261224-BTC",
-      "asset": {
-        "name": "Bitcoin",
-        "ticker": "BTC",
-        "class": "crypto",
-        "venue": "CoinGecko Aggregated Spot"
-      },
-      "published_at": "2026-12-24T02:58:59Z",
-      "window": {
-        "start": "2026-12-23T02:58:59Z",
-        "end": "2026-12-24T02:58:59Z"
-      },
-      "data_as_of": "2026-12-24T02:57:44Z",
-      "reference_price": {
-        "value": null,
-        "currency": "USD",
-        "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-      },
-      "session_status": "continuous",
-      "classification": "Catalyst-driven",
-      "direction": "bearish",
-      "opportunity_score": 53.3,
-      "risk_score": 18.0,
-      "confidence": "medium",
-      "catalyst": {
-        "summary": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "verified": true
-      },
-      "supporting": [
-        "Modest 24h/1d price change (-0.16%); range-bound action.",
-        "Catalyst (verified by 2+ independent sources): Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand [cnbc_rss].",
-        "5 related events logged in rolling 24h window."
-      ],
-      "contradicting": [
-        "Below-average relative volume (0.52x baseline) weakens conviction.",
-        "Short-term move (-0.16%) diverges from multi-day trend (+6.22%)."
-      ],
-      "summary": "Bitcoin (BTC) moved -0.16% over the 24h window with a catalyst-driven setup (bearish bias; opp 53/100, risk 18/100). Primary driver: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand. Risk assessment flags 2 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-      "invalidation": [
-        "Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-      ],
-      "upcoming_events": [],
-      "sources": [
-        {
-          "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coingecko_crypto",
-          "tier": "secondary"
-        },
-        {
-          "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-          "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "cnbc_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-          "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-          "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-          "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-          "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-          "retrieved_at": "2026-12-24T02:58:59Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        }
-      ],
-      "expires_at": "2026-12-31T02:58:59Z",
-      "revisions": [],
-      "evaluation": "pending",
-      "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "freshness": {
-        "status": "fresh",
-        "is_stale": false,
-        "age_minutes": 1.3,
-        "limit_minutes": 90,
-        "note": "Data age 1.3m vs freshness limit 90m."
-      },
-      "score_breakdown": {
-        "technical_strength": 27.4,
-        "catalyst_significance": 88.0,
-        "volume_and_liquidity": 70.4,
-        "target_account_activity": 20.0,
-        "persistence_7d": 31.0,
-        "evidence_quality": 78.0
-      },
-      "analyst_providers": {
-        "technical": "deterministic_fallback",
-        "catalyst": "deterministic_fallback",
-        "risk": "deterministic_fallback"
-      },
-      "_feed_bucket": "daily_brief"
-    }
-  ],
+  "targets": [],
   "risk_alerts": [],
-  "ticker": [
-    {
-      "id": "t24-20261224-ETH",
-      "bucket": "daily_brief",
-      "rank": 1,
-      "ticker_line": "[1] ETH \u00b7 bullish \u00b7 high \u00b7 62/18 \u00b7 Beacon Optics (v1.17.12)",
-      "record": {
-        "id": "t24-20261224-ETH",
-        "asset": {
-          "name": "Ethereum",
-          "ticker": "ETH",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-24T02:58:59Z",
-        "window": {
-          "start": "2026-12-23T02:58:59Z",
-          "end": "2026-12-24T02:58:59Z"
-        },
-        "data_as_of": "2026-12-24T02:57:44Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bullish",
-        "opportunity_score": 62.0,
-        "risk_score": 18.0,
-        "confidence": "high",
-        "catalyst": {
-          "summary": "Beacon Optics (v1.17.12)",
-          "verified": true
-        },
-        "supporting": [
-          "Modest 24h/1d price change (+0.63%); range-bound action.",
-          "Catalyst (verified primary-source event): Beacon Optics (v1.17.12) [github_releases].",
-          "2 related events logged in rolling 24h window."
-        ],
-        "contradicting": [],
-        "summary": "Ethereum (ETH) moved +0.63% over the 24h window with a catalyst-driven setup (bullish bias; opp 62/100, risk 18/100). Primary driver: Beacon Optics (v1.17.12). Risk assessment flags 0 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "invalidation": [
-          "Range resolution against catalyst direction on rising volume invalidates thesis.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Ethereum (ETH)",
-            "url": "https://www.coingecko.com/en/coins/ethereum",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "Beacon Optics (v1.17.12)",
-            "url": "https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "github_releases",
-            "tier": "primary"
-          },
-          {
-            "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-            "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2026-12-31T02:58:59Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.3,
-          "limit_minutes": 90,
-          "note": "Data age 1.3m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 36.8,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 78.0,
-          "target_account_activity": 45.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 92.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      }
-    },
-    {
-      "id": "t24-20261224-BTC",
-      "bucket": "daily_brief",
-      "rank": 2,
-      "ticker_line": "[2] BTC \u00b7 bearish \u00b7 medium \u00b7 53/18 \u00b7 Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "record": {
-        "id": "t24-20261224-BTC",
-        "asset": {
-          "name": "Bitcoin",
-          "ticker": "BTC",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-24T02:58:59Z",
-        "window": {
-          "start": "2026-12-23T02:58:59Z",
-          "end": "2026-12-24T02:58:59Z"
-        },
-        "data_as_of": "2026-12-24T02:57:44Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bearish",
-        "opportunity_score": 53.3,
-        "risk_score": 18.0,
-        "confidence": "medium",
-        "catalyst": {
-          "summary": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-          "verified": true
-        },
-        "supporting": [
-          "Modest 24h/1d price change (-0.16%); range-bound action.",
-          "Catalyst (verified by 2+ independent sources): Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand [cnbc_rss].",
-          "5 related events logged in rolling 24h window."
-        ],
-        "contradicting": [
-          "Below-average relative volume (0.52x baseline) weakens conviction.",
-          "Short-term move (-0.16%) diverges from multi-day trend (+6.22%)."
-        ],
-        "summary": "Bitcoin (BTC) moved -0.16% over the 24h window with a catalyst-driven setup (bearish bias; opp 53/100, risk 18/100). Primary driver: Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand. Risk assessment flags 2 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "invalidation": [
-          "Range resolution against catalyst direction on rising volume invalidates thesis.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-            "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-            "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "cnbc_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-            "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-            "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-            "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-            "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-            "retrieved_at": "2026-12-24T02:58:59Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2026-12-31T02:58:59Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.3,
-          "limit_minutes": 90,
-          "note": "Data age 1.3m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 27.4,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 70.4,
-          "target_account_activity": 20.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 78.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      }
-    }
-  ],
+  "ticker": [],
   "liquidity_floor": {
     "label": "Moderate",
     "description": "Directive v1.1 baseline balanced liquidity floor.",
@@ -802,7 +175,7 @@
     "preset": "moderate"
   },
   "budget_meter": {
-    "date_key": "20261224",
+    "date_key": "20261225",
     "daily_cap_usd": 5.0,
     "daily_spent_usd": 0.0,
     "daily_remaining_usd": 5.0,
@@ -821,11 +194,11 @@
     "status": "ok",
     "inform_before_moving": false,
     "message": "Within budget: projected run $0.0729 (1.5% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-    "updated_at": "2026-12-24T02:59:04Z"
+    "updated_at": "2026-12-25T02:51:53Z"
   },
   "aggregate_eval": {
     "stat_key": "overall",
-    "total_signals": 2,
+    "total_signals": 0,
     "scored_signals": 0,
     "expired_signals": 0,
     "invalidated_signals": 0,
@@ -833,9 +206,9 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-24T02:59:04Z",
+    "updated_at": "2026-12-25T02:51:53Z",
     "direction_accuracy_pct": null,
-    "invalidation_rate_pct": 0.0,
+    "invalidation_rate_pct": null,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
   },
   "public_redaction_active": true
