@@ -167,49 +167,27 @@
     }
   ],
   "latest_health": {
-    "github_releases": {
-      "id": 9,
-      "source_id": "github_releases",
-      "category": "target_accounts",
-      "status": "empty",
-      "item_count": 0,
-      "latency_ms": 872.3,
-      "error_message": null,
-      "checked_at": "2026-12-25T02:51:53Z",
-      "expires_at": "2027-01-01T02:51:53Z"
-    },
-    "coindesk_rss": {
-      "id": 6,
-      "source_id": "coindesk_rss",
-      "category": "news",
-      "status": "ok",
-      "item_count": 5,
-      "latency_ms": 92.9,
-      "error_message": null,
-      "checked_at": "2026-12-25T02:51:52Z",
-      "expires_at": "2027-01-01T02:51:52Z"
-    },
-    "cnbc_rss": {
-      "id": 7,
-      "source_id": "cnbc_rss",
-      "category": "news",
-      "status": "ok",
-      "item_count": 18,
-      "latency_ms": 152.0,
-      "error_message": null,
-      "checked_at": "2026-12-25T02:51:52Z",
-      "expires_at": "2027-01-01T02:51:52Z"
-    },
     "bluesky_accounts": {
       "id": 8,
       "source_id": "bluesky_accounts",
       "category": "target_accounts",
       "status": "ok",
       "item_count": 10,
-      "latency_ms": 106.0,
+      "latency_ms": 134.2,
       "error_message": null,
-      "checked_at": "2026-12-25T02:51:52Z",
-      "expires_at": "2027-01-01T02:51:52Z"
+      "checked_at": "2026-12-26T02:42:44Z",
+      "expires_at": "2027-01-02T02:42:44Z"
+    },
+    "github_releases": {
+      "id": 9,
+      "source_id": "github_releases",
+      "category": "target_accounts",
+      "status": "empty",
+      "item_count": 0,
+      "latency_ms": 857.7,
+      "error_message": null,
+      "checked_at": "2026-12-26T02:42:44Z",
+      "expires_at": "2027-01-02T02:42:44Z"
     },
     "hyperliquid_perps": {
       "id": 4,
@@ -217,10 +195,10 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 235,
-      "latency_ms": 866.0,
+      "latency_ms": 357.9,
       "error_message": null,
-      "checked_at": "2026-12-25T02:51:51Z",
-      "expires_at": "2027-01-01T02:51:51Z"
+      "checked_at": "2026-12-26T02:42:43Z",
+      "expires_at": "2027-01-02T02:42:43Z"
     },
     "sec_edgar": {
       "id": 5,
@@ -228,10 +206,32 @@
       "category": "news",
       "status": "empty",
       "item_count": 0,
-      "latency_ms": 420.6,
+      "latency_ms": 420.0,
       "error_message": null,
-      "checked_at": "2026-12-25T02:51:51Z",
-      "expires_at": "2027-01-01T02:51:51Z"
+      "checked_at": "2026-12-26T02:42:43Z",
+      "expires_at": "2027-01-02T02:42:43Z"
+    },
+    "coindesk_rss": {
+      "id": 6,
+      "source_id": "coindesk_rss",
+      "category": "news",
+      "status": "ok",
+      "item_count": 10,
+      "latency_ms": 87.7,
+      "error_message": null,
+      "checked_at": "2026-12-26T02:42:43Z",
+      "expires_at": "2027-01-02T02:42:43Z"
+    },
+    "cnbc_rss": {
+      "id": 7,
+      "source_id": "cnbc_rss",
+      "category": "news",
+      "status": "ok",
+      "item_count": 4,
+      "latency_ms": 216.4,
+      "error_message": null,
+      "checked_at": "2026-12-26T02:42:43Z",
+      "expires_at": "2027-01-02T02:42:43Z"
     },
     "coinbase_spot": {
       "id": 3,
@@ -239,10 +239,10 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 8,
-      "latency_ms": 2133.5,
+      "latency_ms": 2074.2,
       "error_message": null,
-      "checked_at": "2026-12-25T02:51:50Z",
-      "expires_at": "2027-01-01T02:51:50Z"
+      "checked_at": "2026-12-26T02:42:42Z",
+      "expires_at": "2027-01-02T02:42:42Z"
     },
     "finnhub_equities": {
       "id": 1,
@@ -252,8 +252,8 @@
       "item_count": 0,
       "latency_ms": 0.0,
       "error_message": null,
-      "checked_at": "2026-12-25T02:51:48Z",
-      "expires_at": "2027-01-01T02:51:48Z"
+      "checked_at": "2026-12-26T02:42:40Z",
+      "expires_at": "2027-01-02T02:42:40Z"
     },
     "coingecko_crypto": {
       "id": 2,
@@ -261,10 +261,10 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 25,
-      "latency_ms": 103.8,
+      "latency_ms": 106.0,
       "error_message": null,
-      "checked_at": "2026-12-25T02:51:48Z",
-      "expires_at": "2027-01-01T02:51:48Z"
+      "checked_at": "2026-12-26T02:42:40Z",
+      "expires_at": "2027-01-02T02:42:40Z"
     }
   },
   "config_summary": {
