@@ -6,11 +6,11 @@
   "description": "TRACE24 Daily Brief & Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "items": [
     {
-      "id": "trace24:brief-20261227:nosignal",
+      "id": "trace24:brief-20261228:nosignal",
       "url": "https://bzenny.github.io/trace24-studio/#targets",
-      "title": "Daily Brief (20261227): No strong signals today",
+      "title": "Daily Brief (20261228): No strong signals today",
       "content_text": "No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "date_published": "2026-12-27T02:09:59Z",
+      "date_published": "2026-12-28T02:34:45Z",
       "tags": [
         "daily-brief",
         "no-signal"
