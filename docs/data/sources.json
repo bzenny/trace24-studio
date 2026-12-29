@@ -173,10 +173,10 @@
       "category": "target_accounts",
       "status": "empty",
       "item_count": 0,
-      "latency_ms": 867.4,
+      "latency_ms": 1198.8,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:50Z",
-      "expires_at": "2027-01-04T02:34:50Z"
+      "checked_at": "2026-12-29T04:31:21Z",
+      "expires_at": "2027-01-05T04:31:21Z"
     },
     "sec_edgar": {
       "id": 5,
@@ -184,32 +184,32 @@
       "category": "news",
       "status": "empty",
       "item_count": 0,
-      "latency_ms": 510.7,
+      "latency_ms": 506.0,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:49Z",
-      "expires_at": "2027-01-04T02:34:49Z"
+      "checked_at": "2026-12-29T04:31:20Z",
+      "expires_at": "2027-01-05T04:31:20Z"
     },
     "coindesk_rss": {
       "id": 6,
       "source_id": "coindesk_rss",
       "category": "news",
       "status": "ok",
-      "item_count": 1,
-      "latency_ms": 63.5,
+      "item_count": 7,
+      "latency_ms": 147.3,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:49Z",
-      "expires_at": "2027-01-04T02:34:49Z"
+      "checked_at": "2026-12-29T04:31:20Z",
+      "expires_at": "2027-01-05T04:31:20Z"
     },
     "cnbc_rss": {
       "id": 7,
       "source_id": "cnbc_rss",
       "category": "news",
       "status": "ok",
-      "item_count": 11,
-      "latency_ms": 162.4,
+      "item_count": 23,
+      "latency_ms": 205.8,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:49Z",
-      "expires_at": "2027-01-04T02:34:49Z"
+      "checked_at": "2026-12-29T04:31:20Z",
+      "expires_at": "2027-01-05T04:31:20Z"
     },
     "bluesky_accounts": {
       "id": 8,
@@ -217,21 +217,10 @@
       "category": "target_accounts",
       "status": "ok",
       "item_count": 10,
-      "latency_ms": 131.1,
+      "latency_ms": 330.8,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:49Z",
-      "expires_at": "2027-01-04T02:34:49Z"
-    },
-    "hyperliquid_perps": {
-      "id": 4,
-      "source_id": "hyperliquid_perps",
-      "category": "crypto",
-      "status": "ok",
-      "item_count": 235,
-      "latency_ms": 539.7,
-      "error_message": null,
-      "checked_at": "2026-12-28T02:34:48Z",
-      "expires_at": "2027-01-04T02:34:48Z"
+      "checked_at": "2026-12-29T04:31:20Z",
+      "expires_at": "2027-01-05T04:31:20Z"
     },
     "coinbase_spot": {
       "id": 3,
@@ -239,10 +228,32 @@
       "category": "crypto",
       "status": "ok",
       "item_count": 8,
-      "latency_ms": 2140.1,
+      "latency_ms": 2160.8,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:47Z",
-      "expires_at": "2027-01-04T02:34:47Z"
+      "checked_at": "2026-12-29T04:31:19Z",
+      "expires_at": "2027-01-05T04:31:19Z"
+    },
+    "hyperliquid_perps": {
+      "id": 4,
+      "source_id": "hyperliquid_perps",
+      "category": "crypto",
+      "status": "ok",
+      "item_count": 235,
+      "latency_ms": 268.9,
+      "error_message": null,
+      "checked_at": "2026-12-29T04:31:19Z",
+      "expires_at": "2027-01-05T04:31:19Z"
+    },
+    "coingecko_crypto": {
+      "id": 2,
+      "source_id": "coingecko_crypto",
+      "category": "crypto",
+      "status": "ok",
+      "item_count": 25,
+      "latency_ms": 211.2,
+      "error_message": null,
+      "checked_at": "2026-12-29T04:31:17Z",
+      "expires_at": "2027-01-05T04:31:17Z"
     },
     "finnhub_equities": {
       "id": 1,
@@ -252,19 +263,8 @@
       "item_count": 0,
       "latency_ms": 0.0,
       "error_message": null,
-      "checked_at": "2026-12-28T02:34:45Z",
-      "expires_at": "2027-01-04T02:34:45Z"
-    },
-    "coingecko_crypto": {
-      "id": 2,
-      "source_id": "coingecko_crypto",
-      "category": "crypto",
-      "status": "ok",
-      "item_count": 25,
-      "latency_ms": 254.5,
-      "error_message": null,
-      "checked_at": "2026-12-28T02:34:45Z",
-      "expires_at": "2027-01-04T02:34:45Z"
+      "checked_at": "2026-12-29T04:31:16Z",
+      "expires_at": "2027-01-05T04:31:16Z"
     }
   },
   "config_summary": {

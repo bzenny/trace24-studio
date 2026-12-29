@@ -5,15 +5,37 @@
     <link>https://bzenny.github.io/trace24-studio</link>
     <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:34:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:31:22 +0000</lastBuildDate>
     <item>
-      <title>Daily Brief (20261228): No strong signals today</title>
-      <guid isPermaLink="false">trace24:brief-20261228:nosignal</guid>
+      <title>Daily Brief (20261229): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20261229:nosignal</guid>
       <link>https://bzenny.github.io/trace24-studio/#targets</link>
-      <pubDate>Mon, 28 Dec 2026 02:34:45 +0000</pubDate>
-      <description>No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
+      <pubDate>Tue, 29 Dec 2026 04:31:16 +0000</pubDate>
+      <description>No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).
 
 Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
+    </item>
+    <item>
+      <title>[1] BTC · bullish · medium · 54/18 · The Iran war tested crypto. Here's how Dubai and bitcoin fared</title>
+      <guid isPermaLink="false">t24-20261229-BTC</guid>
+      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261229-BTC</link>
+      <category>Daily Brief</category>
+      <pubDate>Tue, 29 Dec 2026 04:31:16 +0000</pubDate>
+      <description>Bitcoin (BTC) moved +1.79% over the 24h window with a catalyst-driven setup (bullish bias; opp 54/100, risk 18/100). Primary driver: The Iran war tested crypto. Here's how Dubai and bitcoin fared. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.
+
+Classification: Catalyst-driven | Direction: bullish | Opportunity: 54.3/100 | Risk: 18.0/100 | Confidence: medium
+Invalidation:
+- Range resolution against catalyst direction on rising volume invalidates thesis.
+- Official retraction, adverse regulatory filing, or contradicting primary-source disclosure.
+
+Sources:
+- CoinGecko 24h Market Data for Bitcoin (BTC) (https://www.coingecko.com/en/coins/bitcoin)
+- The Iran war tested crypto. Here's how Dubai and bitcoin fared (https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html)
+- Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity (https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity)
+- U.S. launches military strike on Cuba. Bitcoin and gold drop (https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop)
+- Bitcoin mining difficulty heads for its first annual decline since its 2009 launch (https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch)
+
+Notice: Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>
   </channel>
 </rss>
