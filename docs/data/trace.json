@@ -1,125 +1,18 @@
 {
   "windows": {
-    "reference_time": "2026-12-29T04:31:22Z",
-    "primary_start": "2026-12-28T04:31:22Z",
-    "primary_end": "2026-12-29T04:31:22Z",
-    "context_start": "2026-12-22T04:31:22Z",
-    "context_end": "2026-12-29T04:31:22Z",
-    "retention_cutoff": "2026-12-22T04:31:22Z"
+    "reference_time": "2026-12-30T03:11:55Z",
+    "primary_start": "2026-12-29T03:11:55Z",
+    "primary_end": "2026-12-30T03:11:55Z",
+    "context_start": "2026-12-23T03:11:55Z",
+    "context_end": "2026-12-30T03:11:55Z",
+    "retention_cutoff": "2026-12-23T03:11:55Z"
   },
   "retention_days": 7,
-  "signals": [
-    {
-      "id": "t24-20261229-BTC",
-      "asset": {
-        "name": "Bitcoin",
-        "ticker": "BTC",
-        "class": "crypto",
-        "venue": "CoinGecko Aggregated Spot"
-      },
-      "published_at": "2026-12-29T04:31:16Z",
-      "window": {
-        "start": "2026-12-28T04:31:16Z",
-        "end": "2026-12-29T04:31:16Z"
-      },
-      "data_as_of": "2026-12-29T04:30:55Z",
-      "reference_price": {
-        "value": null,
-        "currency": "USD",
-        "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-      },
-      "session_status": "continuous",
-      "classification": "Catalyst-driven",
-      "direction": "bullish",
-      "opportunity_score": 54.3,
-      "risk_score": 18.0,
-      "confidence": "medium",
-      "catalyst": {
-        "summary": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-        "verified": true
-      },
-      "supporting": [
-        "Modest 24h/1d price change (+1.79%); range-bound action.",
-        "Catalyst (verified by 2+ independent sources): The Iran war tested crypto. Here's how Dubai and bitcoin fared [cnbc_rss].",
-        "4 related events logged in rolling 24h window."
-      ],
-      "contradicting": [
-        "Below-average relative volume (0.46x baseline) weakens conviction."
-      ],
-      "summary": "Bitcoin (BTC) moved +1.79% over the 24h window with a catalyst-driven setup (bullish bias; opp 54/100, risk 18/100). Primary driver: The Iran war tested crypto. Here's how Dubai and bitcoin fared. Risk assessment flags 1 counter-indicator(s); key invalidation: Range resolution against catalyst direction on rising volume invalidates thesis.",
-      "invalidation": [
-        "Range resolution against catalyst direction on rising volume invalidates thesis.",
-        "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-      ],
-      "upcoming_events": [],
-      "sources": [
-        {
-          "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "retrieved_at": "2026-12-29T04:31:16Z",
-          "source_id": "coingecko_crypto",
-          "tier": "secondary"
-        },
-        {
-          "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-          "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-          "retrieved_at": "2026-12-29T04:31:16Z",
-          "source_id": "cnbc_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-          "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-          "retrieved_at": "2026-12-29T04:31:16Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-          "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-          "retrieved_at": "2026-12-29T04:31:16Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-          "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-          "retrieved_at": "2026-12-29T04:31:16Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        }
-      ],
-      "expires_at": "2027-01-05T04:31:16Z",
-      "revisions": [],
-      "evaluation": "pending",
-      "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "freshness": {
-        "status": "fresh",
-        "is_stale": false,
-        "age_minutes": 0.4,
-        "limit_minutes": 90,
-        "note": "Data age 0.4m vs freshness limit 90m."
-      },
-      "score_breakdown": {
-        "technical_strength": 32.0,
-        "catalyst_significance": 88.0,
-        "volume_and_liquidity": 69.2,
-        "target_account_activity": 20.0,
-        "persistence_7d": 31.0,
-        "evidence_quality": 78.0
-      },
-      "analyst_providers": {
-        "technical": "deterministic_fallback",
-        "catalyst": "deterministic_fallback",
-        "risk": "deterministic_fallback"
-      },
-      "_feed_bucket": "daily_brief"
-    }
-  ],
+  "signals": [],
   "evaluations": [],
   "aggregate": {
     "stat_key": "overall",
-    "total_signals": 1,
+    "total_signals": 0,
     "scored_signals": 0,
     "expired_signals": 0,
     "invalidated_signals": 0,
@@ -127,9 +20,9 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-29T04:31:22Z",
+    "updated_at": "2026-12-30T03:11:55Z",
     "direction_accuracy_pct": null,
-    "invalidation_rate_pct": 0.0,
+    "invalidation_rate_pct": null,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
   },
   "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently."
