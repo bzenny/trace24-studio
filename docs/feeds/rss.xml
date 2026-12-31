@@ -5,15 +5,38 @@
     <link>https://bzenny.github.io/trace24-studio</link>
     <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:11:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:18:02 +0000</lastBuildDate>
     <item>
-      <title>Daily Brief (20261230): No strong signals today</title>
-      <guid isPermaLink="false">trace24:brief-20261230:nosignal</guid>
+      <title>Daily Brief (20261231): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20261231:nosignal</guid>
       <link>https://bzenny.github.io/trace24-studio/#targets</link>
-      <pubDate>Wed, 30 Dec 2026 03:11:51 +0000</pubDate>
-      <description>No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
+      <pubDate>Thu, 31 Dec 2026 03:17:57 +0000</pubDate>
+      <description>No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).
 
 Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
+    </item>
+    <item>
+      <title>[1] BTC · bullish · medium · 60/18 · 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal</title>
+      <guid isPermaLink="false">t24-20261231-BTC</guid>
+      <link>https://bzenny.github.io/trace24-studio/#signal/t24-20261231-BTC</link>
+      <category>Daily Brief</category>
+      <pubDate>Thu, 31 Dec 2026 03:17:57 +0000</pubDate>
+      <description>Bitcoin (BTC) moved +5.25% over the 24h window with a catalyst-driven setup (bullish bias; opp 60/100, risk 18/100). Primary driver: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal. Risk assessment flags 0 counter-indicator(s); key invalidation: Close below key support at 47678.0 USD invalidates bullish structure.
+
+Classification: Catalyst-driven | Direction: bullish | Opportunity: 59.8/100 | Risk: 18.0/100 | Confidence: medium
+Invalidation:
+- Close below key support at 47678.0 USD invalidates bullish structure.
+- Official retraction, adverse regulatory filing, or contradicting primary-source disclosure.
+
+Sources:
+- CoinGecko 24h Market Data for Bitcoin (BTC) (https://www.coingecko.com/en/coins/bitcoin)
+- 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal (https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal)
+- The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 (https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html)
+- Here's how bitcoin and XRP bear markets keep getting deeper (https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse)
+- 21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup (https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup)
+- Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7% (https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7)
+
+Notice: Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>
   </channel>
 </rss>
