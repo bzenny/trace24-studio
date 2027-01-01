@@ -3,20 +3,20 @@
   "run_status": "completed",
   "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "brief": {
-    "brief_id": "brief-20261231",
-    "date_key": "20261231",
-    "generated_at": "2026-12-31T03:17:57Z",
+    "brief_id": "brief-20270101",
+    "date_key": "20270101",
+    "generated_at": "2027-01-01T03:26:58Z",
     "timezone": "Asia/Manila",
     "liquidity_preset": "Moderate",
     "ai_provider": "deterministic_fallback",
     "ai_is_llm": false,
     "market_context": [
       "Equities: no equity snapshots available in this window.",
-      "Crypto 24/7 (25 tracked): BTC +5.25%; top-universe avg +4.39% as of 2026-12-31T03:17:57Z."
+      "Crypto 24/7 (25 tracked): BTC -3.05%; top-universe avg -1.69% as of 2027-01-01T03:26:58Z."
     ],
     "yesterday_results": {
       "stat_key": "overall",
-      "total_signals": 0,
+      "total_signals": 1,
       "scored_signals": 0,
       "expired_signals": 0,
       "invalidated_signals": 0,
@@ -24,143 +24,21 @@
       "avg_relative_return_pct": 0.0,
       "avg_mfe_pct": 0.0,
       "avg_mae_pct": 0.0,
-      "updated_at": "2026-12-30T03:11:55Z",
+      "updated_at": "2026-12-31T03:18:02Z",
       "direction_accuracy_pct": null,
-      "invalidation_rate_pct": null,
+      "invalidation_rate_pct": 0.0,
       "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
     },
-    "targets": [
-      {
-        "id": "t24-20261231-BTC",
-        "asset": {
-          "name": "Bitcoin",
-          "ticker": "BTC",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-31T03:17:57Z",
-        "window": {
-          "start": "2026-12-30T03:17:57Z",
-          "end": "2026-12-31T03:17:57Z"
-        },
-        "data_as_of": "2026-12-31T03:16:56Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bullish",
-        "opportunity_score": 59.8,
-        "risk_score": 18.0,
-        "confidence": "medium",
-        "catalyst": {
-          "summary": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-          "verified": true
-        },
-        "supporting": [
-          "24h/1d move of +5.25% confirms upward momentum (trend: uptrend).",
-          "Catalyst (verified by 2+ independent sources): 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal [coindesk_rss].",
-          "5 related events logged in rolling 24h window."
-        ],
-        "contradicting": [],
-        "summary": "Bitcoin (BTC) moved +5.25% over the 24h window with a catalyst-driven setup (bullish bias; opp 60/100, risk 18/100). Primary driver: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal. Risk assessment flags 0 counter-indicator(s); key invalidation: Close below key support at 47678.0 USD invalidates bullish structure.",
-        "invalidation": [
-          "Close below key support at 47678.0 USD invalidates bullish structure.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-            "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-            "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
-            "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "cnbc_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-            "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-            "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-            "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2027-01-07T03:17:57Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.0,
-          "limit_minutes": 90,
-          "note": "Data age 1.0m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 49.7,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 76.2,
-          "target_account_activity": 20.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 78.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      }
-    ],
+    "targets": [],
     "risk_alerts": [],
     "no_strong_signals": true,
-    "no_signal_reason": "No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).",
-    "gated_out_count": 22,
+    "no_signal_reason": "No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).",
+    "gated_out_count": 23,
     "gated_out_sample": [
       {
-        "id": "t24-20261231-NEAR",
+        "id": "t24-20270101-NEAR",
         "ticker": "NEAR",
-        "opportunity_score": 41.9,
-        "risk_score": 36.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261231-ZEC",
-        "ticker": "ZEC",
-        "opportunity_score": 43.1,
+        "opportunity_score": 39.1,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -168,9 +46,9 @@
         ]
       },
       {
-        "id": "t24-20261231-UNI",
-        "ticker": "UNI",
-        "opportunity_score": 41.9,
+        "id": "t24-20270101-BTC",
+        "ticker": "BTC",
+        "opportunity_score": 45.8,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -178,39 +56,9 @@
         ]
       },
       {
-        "id": "t24-20261231-CC",
-        "ticker": "CC",
-        "opportunity_score": 41.9,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261231-SOL",
-        "ticker": "SOL",
-        "opportunity_score": 45.2,
-        "risk_score": 36.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261231-ETH",
-        "ticker": "ETH",
-        "opportunity_score": 39.2,
-        "risk_score": 18.0,
-        "gate_failures": [
-          "Gate failed: lacks a verified catalyst or primary-source event.",
-          "Gate failed: evidence confidence is 'low' (requires medium or high)."
-        ]
-      },
-      {
-        "id": "t24-20261231-ADA",
+        "id": "t24-20270101-ADA",
         "ticker": "ADA",
-        "opportunity_score": 35.5,
+        "opportunity_score": 34.6,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -218,9 +66,9 @@
         ]
       },
       {
-        "id": "t24-20261231-HYPE",
-        "ticker": "HYPE",
-        "opportunity_score": 36.0,
+        "id": "t24-20270101-UNI",
+        "ticker": "UNI",
+        "opportunity_score": 34.5,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -228,9 +76,9 @@
         ]
       },
       {
-        "id": "t24-20261231-LINK",
+        "id": "t24-20270101-LINK",
         "ticker": "LINK",
-        "opportunity_score": 38.7,
+        "opportunity_score": 38.5,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -238,9 +86,49 @@
         ]
       },
       {
-        "id": "t24-20261231-BCH",
+        "id": "t24-20270101-SOL",
+        "ticker": "SOL",
+        "opportunity_score": 33.7,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20270101-XLM",
+        "ticker": "XLM",
+        "opportunity_score": 34.8,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20270101-ZEC",
+        "ticker": "ZEC",
+        "opportunity_score": 33.2,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20270101-BCH",
         "ticker": "BCH",
-        "opportunity_score": 35.8,
+        "opportunity_score": 34.2,
+        "risk_score": 18.0,
+        "gate_failures": [
+          "Gate failed: lacks a verified catalyst or primary-source event.",
+          "Gate failed: evidence confidence is 'low' (requires medium or high)."
+        ]
+      },
+      {
+        "id": "t24-20270101-WBT",
+        "ticker": "WBT",
+        "opportunity_score": 34.1,
         "risk_score": 18.0,
         "gate_failures": [
           "Gate failed: lacks a verified catalyst or primary-source event.",
@@ -251,7 +139,7 @@
     "validation_rejections": [],
     "stopped_mid_run_reason": null,
     "budget_meter": {
-      "date_key": "20261231",
+      "date_key": "20270101",
       "daily_cap_usd": 5.0,
       "daily_spent_usd": 0.0,
       "daily_remaining_usd": 5.0,
@@ -270,243 +158,13 @@
       "status": "ok",
       "inform_before_moving": false,
       "message": "Within budget: projected run $0.0000 (0.0% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-      "updated_at": "2026-12-31T03:18:02Z"
+      "updated_at": "2027-01-01T03:27:03Z"
     },
     "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently."
   },
-  "targets": [
-    {
-      "id": "t24-20261231-BTC",
-      "asset": {
-        "name": "Bitcoin",
-        "ticker": "BTC",
-        "class": "crypto",
-        "venue": "CoinGecko Aggregated Spot"
-      },
-      "published_at": "2026-12-31T03:17:57Z",
-      "window": {
-        "start": "2026-12-30T03:17:57Z",
-        "end": "2026-12-31T03:17:57Z"
-      },
-      "data_as_of": "2026-12-31T03:16:56Z",
-      "reference_price": {
-        "value": null,
-        "currency": "USD",
-        "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-      },
-      "session_status": "continuous",
-      "classification": "Catalyst-driven",
-      "direction": "bullish",
-      "opportunity_score": 59.8,
-      "risk_score": 18.0,
-      "confidence": "medium",
-      "catalyst": {
-        "summary": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-        "verified": true
-      },
-      "supporting": [
-        "24h/1d move of +5.25% confirms upward momentum (trend: uptrend).",
-        "Catalyst (verified by 2+ independent sources): 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal [coindesk_rss].",
-        "5 related events logged in rolling 24h window."
-      ],
-      "contradicting": [],
-      "summary": "Bitcoin (BTC) moved +5.25% over the 24h window with a catalyst-driven setup (bullish bias; opp 60/100, risk 18/100). Primary driver: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal. Risk assessment flags 0 counter-indicator(s); key invalidation: Close below key support at 47678.0 USD invalidates bullish structure.",
-      "invalidation": [
-        "Close below key support at 47678.0 USD invalidates bullish structure.",
-        "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-      ],
-      "upcoming_events": [],
-      "sources": [
-        {
-          "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "retrieved_at": "2026-12-31T03:17:57Z",
-          "source_id": "coingecko_crypto",
-          "tier": "secondary"
-        },
-        {
-          "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-          "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-          "retrieved_at": "2026-12-31T03:17:57Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
-          "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-          "retrieved_at": "2026-12-31T03:17:57Z",
-          "source_id": "cnbc_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-          "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-          "retrieved_at": "2026-12-31T03:17:57Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-          "retrieved_at": "2026-12-31T03:17:57Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        },
-        {
-          "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-          "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-          "retrieved_at": "2026-12-31T03:17:57Z",
-          "source_id": "coindesk_rss",
-          "tier": "secondary"
-        }
-      ],
-      "expires_at": "2027-01-07T03:17:57Z",
-      "revisions": [],
-      "evaluation": "pending",
-      "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "freshness": {
-        "status": "fresh",
-        "is_stale": false,
-        "age_minutes": 1.0,
-        "limit_minutes": 90,
-        "note": "Data age 1.0m vs freshness limit 90m."
-      },
-      "score_breakdown": {
-        "technical_strength": 49.7,
-        "catalyst_significance": 88.0,
-        "volume_and_liquidity": 76.2,
-        "target_account_activity": 20.0,
-        "persistence_7d": 31.0,
-        "evidence_quality": 78.0
-      },
-      "analyst_providers": {
-        "technical": "deterministic_fallback",
-        "catalyst": "deterministic_fallback",
-        "risk": "deterministic_fallback"
-      },
-      "_feed_bucket": "daily_brief"
-    }
-  ],
+  "targets": [],
   "risk_alerts": [],
-  "ticker": [
-    {
-      "id": "t24-20261231-BTC",
-      "bucket": "daily_brief",
-      "rank": 1,
-      "ticker_line": "[1] BTC \u00b7 bullish \u00b7 medium \u00b7 60/18 \u00b7 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "record": {
-        "id": "t24-20261231-BTC",
-        "asset": {
-          "name": "Bitcoin",
-          "ticker": "BTC",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-31T03:17:57Z",
-        "window": {
-          "start": "2026-12-30T03:17:57Z",
-          "end": "2026-12-31T03:17:57Z"
-        },
-        "data_as_of": "2026-12-31T03:16:56Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (\u00a75); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bullish",
-        "opportunity_score": 59.8,
-        "risk_score": 18.0,
-        "confidence": "medium",
-        "catalyst": {
-          "summary": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-          "verified": true
-        },
-        "supporting": [
-          "24h/1d move of +5.25% confirms upward momentum (trend: uptrend).",
-          "Catalyst (verified by 2+ independent sources): 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal [coindesk_rss].",
-          "5 related events logged in rolling 24h window."
-        ],
-        "contradicting": [],
-        "summary": "Bitcoin (BTC) moved +5.25% over the 24h window with a catalyst-driven setup (bullish bias; opp 60/100, risk 18/100). Primary driver: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal. Risk assessment flags 0 counter-indicator(s); key invalidation: Close below key support at 47678.0 USD invalidates bullish structure.",
-        "invalidation": [
-          "Close below key support at 47678.0 USD invalidates bullish structure.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-            "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-            "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000",
-            "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "cnbc_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-            "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-            "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-            "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2027-01-07T03:17:57Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.0,
-          "limit_minutes": 90,
-          "note": "Data age 1.0m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 49.7,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 76.2,
-          "target_account_activity": 20.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 78.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      }
-    }
-  ],
+  "ticker": [],
   "liquidity_floor": {
     "label": "Moderate",
     "description": "Directive v1.1 baseline balanced liquidity floor.",
@@ -517,7 +175,7 @@
     "preset": "moderate"
   },
   "budget_meter": {
-    "date_key": "20261231",
+    "date_key": "20270101",
     "daily_cap_usd": 5.0,
     "daily_spent_usd": 0.0,
     "daily_remaining_usd": 5.0,
@@ -536,11 +194,11 @@
     "status": "ok",
     "inform_before_moving": false,
     "message": "Within budget: projected run $0.0729 (1.5% of $5.00 daily cap; single-run ceiling 30% = $1.50).",
-    "updated_at": "2026-12-31T03:18:02Z"
+    "updated_at": "2027-01-01T03:27:04Z"
   },
   "aggregate_eval": {
     "stat_key": "overall",
-    "total_signals": 1,
+    "total_signals": 0,
     "scored_signals": 0,
     "expired_signals": 0,
     "invalidated_signals": 0,
@@ -548,9 +206,9 @@
     "avg_relative_return_pct": 0.0,
     "avg_mfe_pct": 0.0,
     "avg_mae_pct": 0.0,
-    "updated_at": "2026-12-31T03:18:02Z",
+    "updated_at": "2027-01-01T03:27:03Z",
     "direction_accuracy_pct": null,
-    "invalidation_rate_pct": 0.0,
+    "invalidation_rate_pct": null,
     "label": "Hypothetical research evaluation \u2014 not actual trading returns (\u00a712)."
   },
   "public_redaction_active": true

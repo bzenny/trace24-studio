@@ -6,139 +6,15 @@
   "description": "TRACE24 Daily Brief & Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
   "items": [
     {
-      "id": "trace24:brief-20261231:nosignal",
+      "id": "trace24:brief-20270101:nosignal",
       "url": "https://bzenny.github.io/trace24-studio/#targets",
-      "title": "Daily Brief (20261231): No strong signals today",
-      "content_text": "No strong signals today: only 1 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "date_published": "2026-12-31T03:17:57Z",
+      "title": "Daily Brief (20270101): No strong signals today",
+      "content_text": "No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
+      "date_published": "2027-01-01T03:26:58Z",
       "tags": [
         "daily-brief",
         "no-signal"
       ]
-    },
-    {
-      "id": "t24-20261231-BTC",
-      "url": "https://bzenny.github.io/trace24-studio/#signal/t24-20261231-BTC",
-      "title": "[1] BTC · bullish · medium · 60/18 · 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "content_text": "Bitcoin (BTC) moved +5.25% over the 24h window with a catalyst-driven setup (bullish bias; opp 60/100, risk 18/100). Primary driver: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal. Risk assessment flags 0 counter-indicator(s); key invalidation: Close below key support at 47678.0 USD invalidates bullish structure.\n\nResearch signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-      "date_published": "2026-12-31T03:17:57Z",
-      "tags": [
-        "daily-brief",
-        "crypto",
-        "bullish",
-        "catalyst-driven"
-      ],
-      "_trace24": {
-        "id": "t24-20261231-BTC",
-        "asset": {
-          "name": "Bitcoin",
-          "ticker": "BTC",
-          "class": "crypto",
-          "venue": "CoinGecko Aggregated Spot"
-        },
-        "published_at": "2026-12-31T03:17:57Z",
-        "window": {
-          "start": "2026-12-30T03:17:57Z",
-          "end": "2026-12-31T03:17:57Z"
-        },
-        "data_as_of": "2026-12-31T03:16:56Z",
-        "reference_price": {
-          "value": null,
-          "currency": "USD",
-          "redacted_reason": "Raw price omitted from public feed per upstream source non-redistribution licence (§5); view internally in dashboard."
-        },
-        "session_status": "continuous",
-        "classification": "Catalyst-driven",
-        "direction": "bullish",
-        "opportunity_score": 59.8,
-        "risk_score": 18.0,
-        "confidence": "medium",
-        "catalyst": {
-          "summary": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-          "verified": true
-        },
-        "supporting": [
-          "24h/1d move of +5.25% confirms upward momentum (trend: uptrend).",
-          "Catalyst (verified by 2+ independent sources): 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal [coindesk_rss].",
-          "5 related events logged in rolling 24h window."
-        ],
-        "contradicting": [],
-        "summary": "Bitcoin (BTC) moved +5.25% over the 24h window with a catalyst-driven setup (bullish bias; opp 60/100, risk 18/100). Primary driver: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal. Risk assessment flags 0 counter-indicator(s); key invalidation: Close below key support at 47678.0 USD invalidates bullish structure.",
-        "invalidation": [
-          "Close below key support at 47678.0 USD invalidates bullish structure.",
-          "Official retraction, adverse regulatory filing, or contradicting primary-source disclosure."
-        ],
-        "upcoming_events": [],
-        "sources": [
-          {
-            "title": "CoinGecko 24h Market Data for Bitcoin (BTC)",
-            "url": "https://www.coingecko.com/en/coins/bitcoin",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coingecko_crypto",
-            "tier": "secondary"
-          },
-          {
-            "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-            "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-            "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "cnbc_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-            "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-            "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          },
-          {
-            "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-            "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-            "retrieved_at": "2026-12-31T03:17:57Z",
-            "source_id": "coindesk_rss",
-            "tier": "secondary"
-          }
-        ],
-        "expires_at": "2027-01-07T03:17:57Z",
-        "revisions": [],
-        "evaluation": "pending",
-        "notice": "Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.",
-        "freshness": {
-          "status": "fresh",
-          "is_stale": false,
-          "age_minutes": 1.0,
-          "limit_minutes": 90,
-          "note": "Data age 1.0m vs freshness limit 90m."
-        },
-        "score_breakdown": {
-          "technical_strength": 49.7,
-          "catalyst_significance": 88.0,
-          "volume_and_liquidity": 76.2,
-          "target_account_activity": 20.0,
-          "persistence_7d": 31.0,
-          "evidence_quality": 78.0
-        },
-        "analyst_providers": {
-          "technical": "deterministic_fallback",
-          "catalyst": "deterministic_fallback",
-          "risk": "deterministic_fallback"
-        },
-        "_feed_bucket": "daily_brief"
-      }
     }
   ]
 }
