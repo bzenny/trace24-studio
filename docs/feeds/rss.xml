@@ -5,13 +5,13 @@
     <link>https://bzenny.github.io/trace24-studio</link>
     <description>TRACE24 Daily Brief &amp; Risk Alerts. Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:27:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:01:24 +0000</lastBuildDate>
     <item>
-      <title>Daily Brief (20270101): No strong signals today</title>
-      <guid isPermaLink="false">trace24:brief-20270101:nosignal</guid>
+      <title>Daily Brief (20270102): No strong signals today</title>
+      <guid isPermaLink="false">trace24:brief-20270102:nosignal</guid>
       <link>https://bzenny.github.io/trace24-studio/#targets</link>
-      <pubDate>Fri, 01 Jan 2027 03:26:58 +0000</pubDate>
-      <description>No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 23 blocked by gate/risk/freshness/liquidity filters).
+      <pubDate>Sat, 02 Jan 2027 03:01:18 +0000</pubDate>
+      <description>No strong signals today: only 0 candidate(s) cleared all publication gates (minimum required: 3; 0 routed to Risk Alerts, 22 blocked by gate/risk/freshness/liquidity filters).
 
 Research signal, not financial advice. Based on data from the stated window; may be incomplete or wrong. Verify independently.</description>
     </item>
